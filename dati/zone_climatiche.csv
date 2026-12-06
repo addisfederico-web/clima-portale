@@ -285,7 +285,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 001289,Varisella,TO,521,3206,F,nessuna limitazione,nessuna limitazione,24,tabella A
 001290,Vauda Canavese,TO,396,2948,E,15 ottobre,15 aprile,14,tabella A
 001291,Venaus,TO,604,3260,F,nessuna limitazione,nessuna limitazione,24,tabella A
-001292,Venaria Reale,TO,,,,,,,
+001292,Venaria Reale,TO,262,2555,E,15 ottobre,15 aprile,14,tabella A (Venaria)
 001293,Verolengo,TO,169,2607,E,15 ottobre,15 aprile,14,tabella A
 001294,Verrua Savoia,TO,287,2784,E,15 ottobre,15 aprile,14,tabella A
 001295,Vestignè,TO,235,2710,E,15 ottobre,15 aprile,14,tabella A
@@ -309,8 +309,8 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 001314,Volpiano,TO,219,2682,E,15 ottobre,15 aprile,14,tabella A
 001315,Volvera,TO,251,2772,E,15 ottobre,15 aprile,14,tabella A
 001316,Mappano,TO,,,,,,,
-001317,Val di Chy,TO,,,,,,,
-001318,Valchiusa,TO,,,,,,,
+001317,Val di Chy,TO,610,3146,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Alice Superiore
+001318,Valchiusa,TO,680,3258,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Meugliano
 002002,Alagna Valsesia,VC,1191,3877,F,nessuna limitazione,nessuna limitazione,24,tabella A
 002003,Albano Vercellese,VC,151,2779,E,15 ottobre,15 aprile,14,tabella A
 002004,Alice Castello,VC,258,2640,E,15 ottobre,15 aprile,14,tabella A
@@ -391,8 +391,8 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 002163,Villarboit,VC,162,2793,E,15 ottobre,15 aprile,14,tabella A
 002164,Villata,VC,136,2759,E,15 ottobre,15 aprile,14,tabella A
 002166,Vocca,VC,506,2928,E,15 ottobre,15 aprile,14,tabella A
-002170,Alto Sermenza,VC,,,,,,,
-002171,Cellio con Breia,VC,,,,,,,
+002170,Alto Sermenza,VC,1411,4139,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Rima San Giuseppe
+002171,Cellio con Breia,VC,809,3356,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Breia
 003001,Agrate Conturbia,NO,337,2743,E,15 ottobre,15 aprile,14,tabella A
 003002,Ameno,NO,517,2943,E,15 ottobre,15 aprile,14,tabella A
 003006,Armeno,NO,523,2957,E,15 ottobre,15 aprile,14,tabella A
@@ -479,7 +479,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 003158,Vespolate,NO,123,2464,E,15 ottobre,15 aprile,14,tabella A
 003159,Vicolungo,NO,170,2478,E,15 ottobre,15 aprile,14,tabella A
 003164,Vinzaglio,NO,124,2581,E,15 ottobre,15 aprile,14,tabella A
-003166,Gattico-Veruno,NO,,,,,,,
+003166,Gattico-Veruno,NO,383,2802,E,15 ottobre,15 aprile,14,comune soppresso Gattico
 004001,Acceglio,CN,1200,3803,F,nessuna limitazione,nessuna limitazione,24,tabella A
 004002,Aisone,CN,834,3349,F,nessuna limitazione,nessuna limitazione,24,tabella A
 004003,Alba,CN,172,2528,E,15 ottobre,15 aprile,14,tabella A
@@ -528,7 +528,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 004047,Casteldelfino,CN,1296,4107,F,nessuna limitazione,nessuna limitazione,24,tabella A
 004049,Castelletto Stura,CN,447,2869,E,15 ottobre,15 aprile,14,tabella A
 004050,Castelletto Uzzone,CN,425,2842,E,15 ottobre,15 aprile,14,tabella A
-004051,Castellinaldo d'Alba,CN,,,,,,,
+004051,Castellinaldo d'Alba,CN,285,2522,E,15 ottobre,15 aprile,14,tabella A (Castellinaldo)
 004052,Castellino Tanaro,CN,613,3075,F,nessuna limitazione,nessuna limitazione,24,tabella A
 004053,Castelmagno,CN,1141,3730,F,nessuna limitazione,nessuna limitazione,24,tabella A
 004054,Castelnuovo di Ceva,CN,743,3236,F,nessuna limitazione,nessuna limitazione,24,tabella A
@@ -727,7 +727,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 004248,Vinadio,CN,904,3436,F,nessuna limitazione,nessuna limitazione,24,tabella A
 004249,Viola,CN,827,3341,F,nessuna limitazione,nessuna limitazione,24,tabella A
 004250,Vottignasco,CN,380,2892,E,15 ottobre,15 aprile,14,tabella A
-005001,Agliano Terme,AT,,,,,,,
+005001,Agliano Terme,AT,263,2703,E,15 ottobre,15 aprile,14,tabella A (Agliano)
 005002,Albugnano,AT,549,2943,E,15 ottobre,15 aprile,14,tabella A
 005003,Antignano,AT,260,2622,E,15 ottobre,15 aprile,14,tabella A
 005004,Aramengo,AT,357,2782,E,15 ottobre,15 aprile,14,tabella A
@@ -740,13 +740,13 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 005011,Bubbio,AT,224,2670,E,15 ottobre,15 aprile,14,tabella A
 005012,Buttigliera d'Asti,AT,299,2733,E,15 ottobre,15 aprile,14,tabella A
 005013,Calamandrana,AT,151,2535,E,15 ottobre,15 aprile,14,tabella A
-005014,Calliano Monferrato,AT,,,,,,,
+005014,Calliano Monferrato,AT,258,2699,E,15 ottobre,15 aprile,14,tabella A (Calliano)
 005015,Calosso,AT,399,2817,E,15 ottobre,15 aprile,14,tabella A
 005016,Camerano Casasco,AT,300,2734,E,15 ottobre,15 aprile,14,tabella A
 005017,Canelli,AT,157,2540,E,15 ottobre,15 aprile,14,tabella A
 005018,Cantarana,AT,176,2661,E,15 ottobre,15 aprile,14,tabella A
 005019,Capriglio,AT,231,2676,E,15 ottobre,15 aprile,14,tabella A
-005020,Casorzo Monferrato,AT,,,,,,,
+005020,Casorzo Monferrato,AT,275,2713,E,15 ottobre,15 aprile,14,tabella A (Casorzo)
 005021,Cassinasco,AT,447,2858,E,15 ottobre,15 aprile,14,tabella A
 005022,Castagnole delle Lanze,AT,271,2522,E,15 ottobre,15 aprile,14,tabella A
 005023,Castagnole Monferrato,AT,232,2677,E,15 ottobre,15 aprile,14,tabella A
@@ -781,7 +781,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 005053,Ferrere,AT,268,2707,E,15 ottobre,15 aprile,14,tabella A
 005054,Fontanile,AT,276,2714,E,15 ottobre,15 aprile,14,tabella A
 005055,Frinco,AT,217,2664,E,15 ottobre,15 aprile,14,tabella A
-005056,Grana Monferrato,AT,,,,,,,
+005056,Grana Monferrato,AT,289,2725,E,15 ottobre,15 aprile,14,tabella A (Grana)
 005057,Grazzano Badoglio,AT,299,2733,E,15 ottobre,15 aprile,14,tabella A
 005058,Incisa Scapaccino,AT,131,2518,E,15 ottobre,15 aprile,14,tabella A
 005059,Isola d'Asti,AT,136,2628,E,15 ottobre,15 aprile,14,tabella A
@@ -802,7 +802,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 005074,Montaldo Scarampi,AT,258,2699,E,15 ottobre,15 aprile,14,tabella A
 005075,Montechiaro d'Asti,AT,292,2727,E,15 ottobre,15 aprile,14,tabella A
 005076,Montegrosso d'Asti,AT,244,2613,E,15 ottobre,15 aprile,14,tabella A
-005077,Montemagno Monferrato,AT,,,,,,,
+005077,Montemagno Monferrato,AT,260,2701,E,15 ottobre,15 aprile,14,tabella A (Montemagno)
 005080,Nizza Monferrato,AT,138,2524,E,15 ottobre,15 aprile,14,tabella A
 005081,Olmo Gentile,AT,615,2999,E,15 ottobre,15 aprile,14,tabella A
 005082,Passerano Marmorito,AT,320,2751,E,15 ottobre,15 aprile,14,tabella A
@@ -842,8 +842,8 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 005118,Villanova d'Asti,AT,260,2701,E,15 ottobre,15 aprile,14,tabella A
 005119,Villa San Secondo,AT,287,2723,E,15 ottobre,15 aprile,14,tabella A
 005120,Vinchio,AT,269,2708,E,15 ottobre,15 aprile,14,tabella A
-005121,Montiglio Monferrato,AT,,,,,,,
-005122,Moransengo-Tonengo,AT,,,,,,,
+005121,Montiglio Monferrato,AT,225,2671,E,15 ottobre,15 aprile,14,comune soppresso Colcavagno
+005122,Moransengo-Tonengo,AT,400,2818,E,15 ottobre,15 aprile,14,comune soppresso Moransengo
 006001,Acqui Terme,AL,156,2613,E,15 ottobre,15 aprile,14,tabella A
 006002,Albera Ligure,AL,415,2831,E,15 ottobre,15 aprile,14,tabella A
 006003,Alessandria,AL,95,2559,E,15 ottobre,15 aprile,14,tabella A
@@ -886,7 +886,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 006041,Casasco,AL,398,2903,E,15 ottobre,15 aprile,14,tabella A
 006043,Cassine,AL,190,2642,E,15 ottobre,15 aprile,14,tabella A
 006044,Cassinelle,AL,360,2785,E,15 ottobre,15 aprile,14,tabella A
-006045,Castellania Coppi,AL,,,,,,,
+006045,Castellania Coppi,AL,400,2818,E,15 ottobre,15 aprile,14,tabella A (Castellania)
 006046,Castellar Guidobono,AL,144,2655,E,15 ottobre,15 aprile,14,tabella A
 006047,Castellazzo Bormida,AL,104,2567,E,15 ottobre,15 aprile,14,tabella A
 006048,Castelletto d'Erro,AL,544,2939,E,15 ottobre,15 aprile,14,tabella A
@@ -916,7 +916,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 006073,Frassineto Po,AL,104,2804,E,15 ottobre,15 aprile,14,tabella A
 006074,Fresonara,AL,143,2671,E,15 ottobre,15 aprile,14,tabella A
 006075,Frugarolo,AL,112,2609,E,15 ottobre,15 aprile,14,tabella A
-006076,Fubine Monferrato,AL,,,,,,,
+006076,Fubine Monferrato,AL,192,2643,E,15 ottobre,15 aprile,14,tabella A (Fubine)
 006077,Gabiano,AL,300,2734,E,15 ottobre,15 aprile,14,tabella A
 006078,Gamalero,AL,142,2601,E,15 ottobre,15 aprile,14,tabella A
 006079,Garbagna,AL,287,2723,E,15 ottobre,15 aprile,14,tabella A
@@ -1029,8 +1029,8 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 006189,Volpeglino,AL,243,2618,E,15 ottobre,15 aprile,14,tabella A
 006190,Voltaggio,AL,342,2743,E,15 ottobre,15 aprile,14,tabella A
 006191,Cassano Spinola,AL,191,2712,E,15 ottobre,15 aprile,14,tabella A
-006192,Alluvioni Piovera,AL,,,,,,,
-006193,Lu e Cuccaro Monferrato,AL,,,,,,,
+006192,Alluvioni Piovera,AL,77,2547,E,15 ottobre,15 aprile,14,comune soppresso Alluvioni Cambiò
+006193,Lu e Cuccaro Monferrato,AL,232,2677,E,15 ottobre,15 aprile,14,comune soppresso Cuccaro Monferrato
 096001,Ailoche,BI,569,3044,F,nessuna limitazione,nessuna limitazione,24,tabella A
 096002,Andorno Micca,BI,544,3012,F,nessuna limitazione,nessuna limitazione,24,tabella A
 096003,Benna,BI,277,2665,E,15 ottobre,15 aprile,14,tabella A
@@ -1103,8 +1103,8 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 096083,Zumaglia,BI,573,3049,F,nessuna limitazione,nessuna limitazione,24,tabella A
 096085,Lessona,BI,360,2772,E,15 ottobre,15 aprile,14,tabella A
 096086,Campiglia Cervo,BI,775,3312,F,nessuna limitazione,nessuna limitazione,24,tabella A
-096087,Quaregna Cerreto,BI,,,,,,,
-096088,Valdilana,BI,,,,,,,
+096087,Quaregna Cerreto,BI,325,2727,E,15 ottobre,15 aprile,14,comune soppresso Cerreto Castello
+096088,Valdilana,BI,450,2895,E,15 ottobre,15 aprile,14,comune soppresso Soprana
 103001,Antrona Schieranco,VB,902,3477,F,nessuna limitazione,nessuna limitazione,24,tabella A
 103002,Anzola d'Ossola,VB,210,2577,E,15 ottobre,15 aprile,14,tabella A
 103003,Arizzano,VB,458,2900,E,15 ottobre,15 aprile,14,tabella A
@@ -1177,8 +1177,8 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 103075,Villadossola,VB,257,2523,E,15 ottobre,15 aprile,14,tabella A
 103076,Villette,VB,807,3354,F,nessuna limitazione,nessuna limitazione,24,tabella A
 103077,Vogogna,VB,226,2598,E,15 ottobre,15 aprile,14,tabella A
-103078,Borgomezzavalle,VB,,,,,,,
-103079,Valle Cannobina,VB,,,,,,,
+103078,Borgomezzavalle,VB,557,3029,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Seppiana
+103079,Valle Cannobina,VB,410,3042,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Cavaglio-Spoccia
 007001,Allein,AO,1190,3994,F,nessuna limitazione,nessuna limitazione,24,tabella A
 007002,Antey-Saint-André,AO,1074,3843,F,nessuna limitazione,nessuna limitazione,24,tabella A
 007003,Aosta,AO,583,2850,E,15 ottobre,15 aprile,14,tabella A
@@ -1242,7 +1242,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 007061,Saint-Nicolas,AO,1200,4032,F,nessuna limitazione,nessuna limitazione,24,tabella A
 007062,Saint-Oyen,AO,1372,4292,F,nessuna limitazione,nessuna limitazione,24,tabella A
 007063,Saint-Pierre,AO,676,3263,F,nessuna limitazione,nessuna limitazione,24,tabella A
-007064,Saint-Rhémy-en-Bosses,AO,,,,,,,
+007064,Saint-Rhémy-en-Bosses,AO,1519,4511,F,nessuna limitazione,nessuna limitazione,24,tabella A (Saint-Rhemy)
 007065,Saint-Vincent,AO,575,3053,F,nessuna limitazione,nessuna limitazione,24,tabella A
 007066,Sarre,AO,625,2935,E,15 ottobre,15 aprile,14,tabella A
 007067,Torgnon,AO,1489,4466,F,nessuna limitazione,nessuna limitazione,24,tabella A
@@ -1386,9 +1386,9 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 012139,Viggiù,VA,482,2712,E,15 ottobre,15 aprile,14,tabella A
 012140,Vizzola Ticino,VA,206,2614,E,15 ottobre,15 aprile,14,tabella A
 012141,Sangiano,VA,223,2458,E,15 ottobre,15 aprile,14,tabella A
-012142,Maccagno con Pino e Veddasca,VA,,,,,,,
-012143,Cadrezzate con Osmate,VA,,,,,,,
-012144,Bardello con Malgesso e Bregano,VA,,,,,,,
+012142,Maccagno con Pino e Veddasca,VA,210,2415,E,15 ottobre,15 aprile,14,comune soppresso Maccagno
+012143,Cadrezzate con Osmate,VA,281,2513,E,15 ottobre,15 aprile,14,comune soppresso Cadrezzate
+012144,Bardello con Malgesso e Bregano,VA,263,2513,E,15 ottobre,15 aprile,14,comune soppresso Bardello
 013003,Albavilla,CO,429,2679,E,15 ottobre,15 aprile,14,tabella A
 013004,Albese con Cassano,CO,402,2640,E,15 ottobre,15 aprile,14,tabella A
 013005,Albiolo,CO,423,2670,E,15 ottobre,15 aprile,14,tabella A
@@ -1528,14 +1528,14 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 013245,Villa Guardia,CO,350,2627,E,15 ottobre,15 aprile,14,tabella A
 013246,Zelbio,CO,802,3208,F,nessuna limitazione,nessuna limitazione,24,tabella A
 013248,San Siro,CO,220,2246,E,15 ottobre,15 aprile,14,tabella A
-013249,Gravedona ed Uniti,CO,,,,,,,
+013249,Gravedona ed Uniti,CO,210,2368,E,15 ottobre,15 aprile,14,comune soppresso Consiglio di Rumo
 013250,Bellagio,CO,229,2259,E,15 ottobre,15 aprile,14,tabella A
-013251,Colverde,CO,,,,,,,
-013252,Tremezzina,CO,,,,,,,
-013253,Alta Valle Intelvi,CO,,,,,,,
-013254,Centro Valle Intelvi,CO,,,,,,,
-013255,Solbiate con Cagno,CO,,,,,,,
-013256,Uggiate con Ronago,CO,,,,,,,
+013251,Colverde,CO,385,2676,E,15 ottobre,15 aprile,14,comune soppresso Drezzo
+013252,Tremezzina,CO,209,2366,E,15 ottobre,15 aprile,14,comune soppresso Lenno
+013253,Alta Valle Intelvi,CO,907,3358,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Lanzo d'Intelvi
+013254,Centro Valle Intelvi,CO,822,3237,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Casasco d'Intelvi
+013255,Solbiate con Cagno,CO,405,2705,E,15 ottobre,15 aprile,14,comune soppresso Cagno
+013256,Uggiate con Ronago,CO,357,2637,E,15 ottobre,15 aprile,14,comune soppresso Ronago
 014001,Albaredo per San Marco,SO,950,3419,F,nessuna limitazione,nessuna limitazione,24,tabella A
 014002,Albosaggia,SO,490,3256,F,nessuna limitazione,nessuna limitazione,24,tabella A
 014003,Andalo Valtellino,SO,229,3011,F,nessuna limitazione,nessuna limitazione,24,tabella A
@@ -1745,7 +1745,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 015248,Villa Cortese,MI,190,2617,E,15 ottobre,15 aprile,14,tabella A
 015249,Vanzaghello,MI,194,2673,E,15 ottobre,15 aprile,14,tabella A
 015250,Baranzate,MI,,,,,,,
-015251,Vermezzo con Zelo,MI,,,,,,,
+015251,Vermezzo con Zelo,MI,119,2586,E,15 ottobre,15 aprile,14,comune soppresso Vermezzo
 016001,Adrara San Martino,BG,355,2574,E,15 ottobre,15 aprile,14,tabella A
 016002,Adrara San Rocco,BG,431,2682,E,15 ottobre,15 aprile,14,tabella A
 016003,Albano Sant'Alessandro,BG,243,2525,E,15 ottobre,15 aprile,14,tabella A
@@ -1987,8 +1987,8 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 016249,Cornalba,BG,893,3338,F,nessuna limitazione,nessuna limitazione,24,tabella A
 016250,Medolago,BG,246,2419,E,15 ottobre,15 aprile,14,tabella A
 016251,Solza,BG,254,2430,E,15 ottobre,15 aprile,14,tabella A
-016252,Sant'Omobono Terme,BG,,,,,,,
-016253,Val Brembilla,BG,,,,,,,
+016252,Sant'Omobono Terme,BG,627,2960,E,15 ottobre,15 aprile,14,comune soppresso Valsecca
+016253,Val Brembilla,BG,425,2775,E,15 ottobre,15 aprile,14,comune soppresso Brembilla
 017001,Acquafredda,BS,55,2399,E,15 ottobre,15 aprile,14,tabella A
 017002,Adro,BS,271,2597,E,15 ottobre,15 aprile,14,tabella A
 017003,Agnosine,BS,465,2881,E,15 ottobre,15 aprile,14,tabella A
@@ -2080,7 +2080,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 017089,Limone sul Garda,BS,66,2176,E,15 ottobre,15 aprile,14,tabella A
 017090,Lodrino,BS,725,3233,F,nessuna limitazione,nessuna limitazione,24,tabella A
 017091,Lograto,BS,113,2410,E,15 ottobre,15 aprile,14,tabella A
-017092,Lonato del Garda,BS,,,,,,,
+017092,Lonato del Garda,BS,188,2399,E,15 ottobre,15 aprile,14,tabella A (Lonato)
 017093,Longhena,BS,91,2410,E,15 ottobre,15 aprile,14,tabella A
 017094,Losine,BS,391,2768,E,15 ottobre,15 aprile,14,tabella A
 017095,Lozio,BS,975,3604,F,nessuna limitazione,nessuna limitazione,24,tabella A
@@ -2176,7 +2176,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 017186,Torbole Casaglia,BS,120,2410,E,15 ottobre,15 aprile,14,tabella A
 017187,Toscolano-Maderno,BS,86,2265,E,15 ottobre,15 aprile,14,tabella A
 017188,Travagliato,BS,129,2410,E,15 ottobre,15 aprile,14,tabella A
-017189,Tremosine sul Garda,BS,,,,,,,
+017189,Tremosine sul Garda,BS,414,2801,E,15 ottobre,15 aprile,14,tabella A (Tremosine)
 017190,Trenzano,BS,108,2410,E,15 ottobre,15 aprile,14,tabella A
 017191,Treviso Bresciano,BS,687,3192,F,nessuna limitazione,nessuna limitazione,24,tabella A
 017192,Urago d'Oglio,BS,131,2251,E,15 ottobre,15 aprile,14,tabella A
@@ -2217,7 +2217,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 018023,Bressana Bottarone,PV,69,2619,E,15 ottobre,15 aprile,14,tabella A
 018024,Broni,PV,88,2628,E,15 ottobre,15 aprile,14,tabella A
 018025,Calvignano,PV,275,2973,E,15 ottobre,15 aprile,14,tabella A
-018026,Campospinoso Albaredo,PV,,,,,,,
+018026,Campospinoso Albaredo,PV,62,2628,E,15 ottobre,15 aprile,14,comune soppresso Albaredo Arnaboldi
 018027,Candia Lomellina,PV,102,2812,E,15 ottobre,15 aprile,14,tabella A
 018029,Canneto Pavese,PV,233,2878,E,15 ottobre,15 aprile,14,tabella A
 018030,Carbonara al Ticino,PV,83,2619,E,15 ottobre,15 aprile,14,tabella A
@@ -2260,7 +2260,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 018069,Garlasco,PV,93,2619,E,15 ottobre,15 aprile,14,tabella A
 018071,Gerenzago,PV,74,2623,E,15 ottobre,15 aprile,14,tabella A
 018072,Giussago,PV,93,2619,E,15 ottobre,15 aprile,14,tabella A
-018073,Godiasco Salice Terme,PV,,,,,,,
+018073,Godiasco Salice Terme,PV,196,2690,E,15 ottobre,15 aprile,14,tabella A (Godiasco)
 018074,Golferenzo,PV,464,3003,F,nessuna limitazione,nessuna limitazione,24,tabella A
 018075,Gravellona Lomellina,PV,118,2673,E,15 ottobre,15 aprile,14,tabella A
 018076,Gropello Cairoli,PV,89,2619,E,15 ottobre,15 aprile,14,tabella A
@@ -2309,7 +2309,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 018119,Rea,PV,63,2619,E,15 ottobre,15 aprile,14,tabella A
 018120,Redavalle,PV,85,2628,E,15 ottobre,15 aprile,14,tabella A
 018121,Retorbido,PV,169,2685,E,15 ottobre,15 aprile,14,tabella A
-018122,Rivanazzano Terme,PV,,,,,,,
+018122,Rivanazzano Terme,PV,153,2685,E,15 ottobre,15 aprile,14,tabella A (Rivanazzano)
 018123,Robbio,PV,122,2614,E,15 ottobre,15 aprile,14,tabella A
 018124,Robecco Pavese,PV,75,2619,E,15 ottobre,15 aprile,14,tabella A
 018125,Rocca de' Giorgi,PV,219,2745,E,15 ottobre,15 aprile,14,tabella A
@@ -2376,9 +2376,9 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 018188,Zerbo,PV,68,2628,E,15 ottobre,15 aprile,14,tabella A
 018189,Zerbolò,PV,68,2619,E,15 ottobre,15 aprile,14,tabella A
 018190,Zinasco,PV,84,2619,E,15 ottobre,15 aprile,14,tabella A
-018191,Cornale e Bastida,PV,,,,,,,
-018192,Corteolona e Genzone,PV,,,,,,,
-018193,Colli Verdi,PV,,,,,,,
+018191,Cornale e Bastida,PV,77,2619,E,15 ottobre,15 aprile,14,comune soppresso Bastida de' Dossi
+018192,Corteolona e Genzone,PV,71,2628,E,15 ottobre,15 aprile,14,comune soppresso Corteolona
+018193,Colli Verdi,PV,410,2917,E,15 ottobre,15 aprile,14,comune soppresso Canevino
 019001,Acquanegra Cremonese,CR,45,2545,E,15 ottobre,15 aprile,14,tabella A
 019002,Agnadello,CR,94,2557,E,15 ottobre,15 aprile,14,tabella A
 019003,Annicco,CR,60,2545,E,15 ottobre,15 aprile,14,tabella A
@@ -2491,7 +2491,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 019113,Vescovato,CR,46,2389,E,15 ottobre,15 aprile,14,tabella A
 019114,Volongo,CR,43,2389,E,15 ottobre,15 aprile,14,tabella A
 019115,Voltido,CR,35,2389,E,15 ottobre,15 aprile,14,tabella A
-019116,Piadena Drizzona,CR,,,,,,,
+019116,Piadena Drizzona,CR,34,2389,E,15 ottobre,15 aprile,14,comune soppresso Drizzona
 020001,Acquanegra sul Chiese,MN,31,2388,E,15 ottobre,15 aprile,14,tabella A
 020002,Asola,MN,42,2420,E,15 ottobre,15 aprile,14,tabella A
 020003,Bagnolo San Vito,MN,19,2388,E,15 ottobre,15 aprile,14,tabella A
@@ -2541,11 +2541,11 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 020054,Sabbioneta,MN,18,2435,E,15 ottobre,15 aprile,14,tabella A
 020055,San Benedetto Po,MN,19,2388,E,15 ottobre,15 aprile,14,tabella A
 020056,San Giacomo delle Segnate,MN,16,2393,E,15 ottobre,15 aprile,14,tabella A
-020057,San Giorgio Bigarello,MN,,,,,,,
+020057,San Giorgio Bigarello,MN,23,2388,E,15 ottobre,15 aprile,14,comune soppresso Bigarello
 020058,San Giovanni del Dosso,MN,16,2334,E,15 ottobre,15 aprile,14,tabella A
 020059,San Martino dall'Argine,MN,29,2388,E,15 ottobre,15 aprile,14,tabella A
 020060,Schivenoglia,MN,16,2393,E,15 ottobre,15 aprile,14,tabella A
-020061,Sermide e Felonica,MN,,,,,,,
+020061,Sermide e Felonica,MN,11,2355,E,15 ottobre,15 aprile,14,comune soppresso Felonica
 020062,Serravalle a Po,MN,15,2388,E,15 ottobre,15 aprile,14,tabella A
 020063,Solferino,MN,124,2442,E,15 ottobre,15 aprile,14,tabella A
 020064,Sustinente,MN,17,2388,E,15 ottobre,15 aprile,14,tabella A
@@ -2553,9 +2553,9 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 020066,Viadana,MN,26,2435,E,15 ottobre,15 aprile,14,tabella A
 020068,Villimpenta,MN,18,2388,E,15 ottobre,15 aprile,14,tabella A
 020070,Volta Mantovana,MN,91,2526,E,15 ottobre,15 aprile,14,tabella A
-020071,Borgo Virgilio,MN,,,,,,,
-020072,Borgo Mantovano,MN,,,,,,,
-020073,Borgocarbonara,MN,,,,,,,
+020071,Borgo Virgilio,MN,19,2388,E,15 ottobre,15 aprile,14,comune soppresso Borgoforte
+020072,Borgo Mantovano,MN,16,2388,E,15 ottobre,15 aprile,14,comune soppresso Pieve di Coriano
+020073,Borgocarbonara,MN,14,2355,E,15 ottobre,15 aprile,14,comune soppresso Borgofranco sul Po
 097001,Abbadia Lariana,LC,204,2359,E,15 ottobre,15 aprile,14,tabella A
 097002,Airuno,LC,222,2385,E,15 ottobre,15 aprile,14,tabella A
 097003,Annone di Brianza,LC,265,2446,E,15 ottobre,15 aprile,14,tabella A
@@ -2637,9 +2637,9 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 097084,Varenna,LC,220,2246,E,15 ottobre,15 aprile,14,tabella A
 097086,Vercurago,LC,225,2389,E,15 ottobre,15 aprile,14,tabella A
 097090,Viganò,LC,390,2623,E,15 ottobre,15 aprile,14,tabella A
-097091,Verderio,LC,,,,,,,
-097092,La Valletta Brianza,LC,,,,,,,
-097093,Valvarrone,LC,,,,,,,
+097091,Verderio,LC,249,2423,E,15 ottobre,15 aprile,14,comune soppresso Verderio Inferiore
+097092,La Valletta Brianza,LC,374,2601,E,15 ottobre,15 aprile,14,comune soppresso Perego
+097093,Valvarrone,LC,704,3069,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Introzzo
 098001,Abbadia Cerreto,LO,64,2557,E,15 ottobre,15 aprile,14,tabella A
 098002,Bertonico,LO,63,2549,E,15 ottobre,15 aprile,14,tabella A
 098003,Boffalora d'Adda,LO,78,2557,E,15 ottobre,15 aprile,14,tabella A
@@ -2699,7 +2699,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 098059,Valera Fratta,LO,78,2623,E,15 ottobre,15 aprile,14,tabella A
 098060,Villanova del Sillaro,LO,69,2551,E,15 ottobre,15 aprile,14,tabella A
 098061,Zelo Buon Persico,LO,95,2557,E,15 ottobre,15 aprile,14,tabella A
-098062,Castelgerundo,LO,,,,,,,
+098062,Castelgerundo,LO,59,2545,E,15 ottobre,15 aprile,14,comune soppresso Camairago
 108001,Agrate Brianza,MB,162,2557,E,15 ottobre,15 aprile,14,tabella A
 108002,Aicurzio,MB,230,2415,E,15 ottobre,15 aprile,14,tabella A
 108003,Albiate,MB,233,2469,E,15 ottobre,15 aprile,14,tabella A
@@ -2806,8 +2806,8 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 021049,Martello,BZ,1312,4369,F,nessuna limitazione,nessuna limitazione,24,tabella A
 021050,Meltina,BZ,1142,4186,F,nessuna limitazione,nessuna limitazione,24,tabella A
 021051,Merano,BZ,325,2863,E,15 ottobre,15 aprile,14,tabella A
-021052,Monguelfo-Tesido,BZ,,,,,,,
-021053,Montagna sulla strada del vino,BZ,,,,,,,
+021052,Monguelfo-Tesido,BZ,1087,4323,F,nessuna limitazione,nessuna limitazione,24,tabella A (Monguelfo)
+021053,Montagna sulla strada del vino,BZ,497,3182,F,nessuna limitazione,nessuna limitazione,24,tabella A (Montagna)
 021054,Moso in Passiria,BZ,1007,4058,F,nessuna limitazione,nessuna limitazione,24,tabella A
 021055,Nalles,BZ,321,2915,E,15 ottobre,15 aprile,14,tabella A
 021056,Naturno,BZ,528,3188,F,nessuna limitazione,nessuna limitazione,24,tabella A
@@ -2830,7 +2830,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 021073,Rifiano,BZ,504,3160,F,nessuna limitazione,nessuna limitazione,24,tabella A
 021074,Rio di Pusteria,BZ,777,3646,F,nessuna limitazione,nessuna limitazione,24,tabella A
 021075,Rodengo,BZ,885,3832,F,nessuna limitazione,nessuna limitazione,24,tabella A
-021076,Salorno sulla strada del vino,BZ,,,,,,,
+021076,Salorno sulla strada del vino,BZ,224,2740,E,15 ottobre,15 aprile,14,tabella A (Salorno)
 021077,San Candido,BZ,1175,4188,F,nessuna limitazione,nessuna limitazione,24,tabella A
 021079,San Genesio Atesino,BZ,1087,4073,F,nessuna limitazione,nessuna limitazione,24,tabella A
 021080,San Leonardo in Passiria,BZ,689,3453,F,nessuna limitazione,nessuna limitazione,24,tabella A
@@ -2854,7 +2854,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 021099,Tesimo,BZ,635,3375,F,nessuna limitazione,nessuna limitazione,24,tabella A
 021100,Tires,BZ,1028,4050,F,nessuna limitazione,nessuna limitazione,24,tabella A
 021101,Tirolo,BZ,594,3307,F,nessuna limitazione,nessuna limitazione,24,tabella A
-021102,Trodena nel parco naturale,BZ,,,,,,,
+021102,Trodena nel parco naturale,BZ,1127,4172,F,nessuna limitazione,nessuna limitazione,24,tabella A (Trodena)
 021103,Tubre,BZ,1240,4447,F,nessuna limitazione,nessuna limitazione,24,tabella A
 021104,Ultimo,BZ,1190,4228,F,nessuna limitazione,nessuna limitazione,24,tabella A
 021105,Vadena,BZ,243,2933,E,15 ottobre,15 aprile,14,tabella A
@@ -2887,7 +2887,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 022022,Borgo Valsugana,TN,380,2984,E,15 ottobre,15 aprile,14,tabella A
 022025,Brentonico,TN,692,3470,F,nessuna limitazione,nessuna limitazione,24,tabella A
 022026,Bresimo,TN,1036,4007,F,nessuna limitazione,nessuna limitazione,24,tabella A
-022029,Caderzone Terme,TN,,,,,,,
+022029,Caderzone Terme,TN,723,3519,F,nessuna limitazione,nessuna limitazione,24,tabella A (Caderzone)
 022032,Calceranica al Lago,TN,465,3066,F,nessuna limitazione,nessuna limitazione,24,tabella A
 022033,Caldes,TN,697,3326,F,nessuna limitazione,nessuna limitazione,24,tabella A
 022034,Caldonazzo,TN,480,3089,F,nessuna limitazione,nessuna limitazione,24,tabella A
@@ -2925,7 +2925,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 022087,Folgaria,TN,1166,4141,F,nessuna limitazione,nessuna limitazione,24,tabella A
 022089,Fornace,TN,740,3545,F,nessuna limitazione,nessuna limitazione,24,tabella A
 022090,Frassilongo,TN,852,3720,F,nessuna limitazione,nessuna limitazione,24,tabella A
-022091,Garniga Terme,TN,,,,,,,
+022091,Garniga Terme,TN,810,3654,F,nessuna limitazione,nessuna limitazione,24,tabella A (Garniga)
 022092,Giovo,TN,496,3059,F,nessuna limitazione,nessuna limitazione,24,tabella A
 022093,Giustino,TN,770,3592,F,nessuna limitazione,nessuna limitazione,24,tabella A
 022095,Grigno,TN,263,2801,E,15 ottobre,15 aprile,14,tabella A
@@ -2967,12 +2967,12 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 022150,Rabbi,TN,1095,4099,F,nessuna limitazione,nessuna limitazione,24,tabella A
 022153,Riva del Garda,TN,73,2276,E,15 ottobre,15 aprile,14,tabella A
 022155,Romeno,TN,961,3890,F,nessuna limitazione,nessuna limitazione,24,tabella A
-022156,Roncegno Terme,TN,,,,,,,
+022156,Roncegno Terme,TN,535,3120,F,nessuna limitazione,nessuna limitazione,24,tabella A (Roncegno)
 022157,Ronchi Valsugana,TN,776,3601,F,nessuna limitazione,nessuna limitazione,24,tabella A
 022159,Ronzone,TN,1085,4082,F,nessuna limitazione,nessuna limitazione,24,tabella A
 022160,Roverè della Luna,TN,251,2888,E,15 ottobre,15 aprile,14,tabella A
 022161,Rovereto,TN,204,2713,E,15 ottobre,15 aprile,14,tabella A
-022162,Ruffrè-Mendola,TN,,,,,,,
+022162,Ruffrè-Mendola,TN,1200,4263,F,nessuna limitazione,nessuna limitazione,24,tabella A (Ruffrè)
 022163,Rumo,TN,944,3863,F,nessuna limitazione,nessuna limitazione,24,tabella A
 022164,Sagron Mis,TN,1062,4047,F,nessuna limitazione,nessuna limitazione,24,tabella A
 022165,Samone,TN,673,3441,F,nessuna limitazione,nessuna limitazione,24,tabella A
@@ -2983,7 +2983,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 022171,Scurelle,TN,375,2976,E,15 ottobre,15 aprile,14,tabella A
 022172,Segonzano,TN,660,3420,F,nessuna limitazione,nessuna limitazione,24,tabella A
 022173,Sfruz,TN,1015,3974,F,nessuna limitazione,nessuna limitazione,24,tabella A
-022176,Soraga di Fassa,TN,,,,,,,
+022176,Soraga di Fassa,TN,1220,4294,F,nessuna limitazione,nessuna limitazione,24,tabella A (Soraga)
 022177,Sover,TN,831,3687,F,nessuna limitazione,nessuna limitazione,24,tabella A
 022179,Spiazzo,TN,645,3405,F,nessuna limitazione,nessuna limitazione,24,tabella A
 022180,Spormaggiore,TN,565,3272,F,nessuna limitazione,nessuna limitazione,24,tabella A
@@ -3010,33 +3010,33 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 022222,Villa Lagarina,TN,180,2675,E,15 ottobre,15 aprile,14,tabella A
 022224,Volano,TN,189,2689,E,15 ottobre,15 aprile,14,tabella A
 022226,Ziano di Fiemme,TN,953,3877,F,nessuna limitazione,nessuna limitazione,24,tabella A
-022228,Comano Terme,TN,,,,,,,
-022229,Ledro,TN,,,,,,,
-022230,Predaia,TN,,,,,,,
-022231,San Lorenzo Dorsino,TN,,,,,,,
-022232,Valdaone,TN,,,,,,,
-022233,Dimaro Folgarida,TN,,,,,,,
-022234,Pieve di Bono-Prezzo,TN,,,,,,,
-022235,Altavalle,TN,,,,,,,
-022236,Altopiano della Vigolana,TN,,,,,,,
-022237,Amblar-Don,TN,,,,,,,
-022238,Borgo Chiese,TN,,,,,,,
-022239,Borgo Lares,TN,,,,,,,
-022240,Castel Ivano,TN,,,,,,,
-022241,Cembra Lisignago,TN,,,,,,,
-022242,Contà,TN,,,,,,,
-022243,Madruzzo,TN,,,,,,,
-022244,Porte di Rendena,TN,,,,,,,
-022245,Primiero San Martino di Castrozza,TN,,,,,,,
-022246,Sella Giudicarie,TN,,,,,,,
+022228,Comano Terme,TN,523,3180,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Bleggio Inferiore
+022229,Ledro,TN,697,3478,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Bezzecca
+022230,Predaia,TN,831,3687,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Coredo
+022231,San Lorenzo Dorsino,TN,635,3381,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Dorsino
+022232,Valdaone,TN,637,3384,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Bersone
+022233,Dimaro Folgarida,TN,766,3586,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Dimaro
+022234,Pieve di Bono-Prezzo,TN,514,3193,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Pieve di Bono
+022235,Altavalle,TN,673,3441,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Faver
+022236,Altopiano della Vigolana,TN,688,3464,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Bosentino
+022237,Amblar-Don,TN,980,3920,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Amblar
+022238,Borgo Chiese,TN,893,3784,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Brione
+022239,Borgo Lares,TN,575,3288,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Bolbeno
+022240,Castel Ivano,TN,553,3253,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Spera
+022241,Cembra Lisignago,TN,667,3431,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Cembra
+022242,Contà,TN,572,3283,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Cunevo
+022243,Madruzzo,TN,409,3029,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Calavino
+022244,Porte di Rendena,TN,600,3327,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Darè
+022245,Primiero San Martino di Castrozza,TN,710,3498,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Fiera di Primiero
+022246,Sella Giudicarie,TN,823,3675,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Bondo
 022247,Tre Ville,TN,300,2734,E,15 ottobre,15 aprile,14,tabella A
-022248,Vallelaghi,TN,,,,,,,
-022249,Ville d'Anaunia,TN,,,,,,,
-022250,San Giovanni di Fassa,TN,,,,,,,
-022251,Terre d'Adige,TN,,,,,,,
-022252,Borgo d'Anaunia,TN,,,,,,,
-022253,Novella,TN,,,,,,,
-022254,Ville di Fiemme,TN,,,,,,,
+022248,Vallelaghi,TN,286,2825,E,15 ottobre,15 aprile,14,comune soppresso Padergnone
+022249,Ville d'Anaunia,TN,551,3250,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Nanno
+022250,San Giovanni di Fassa,TN,1325,4700,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Pozza di Fassa
+022251,Terre d'Adige,TN,207,2745,E,15 ottobre,15 aprile,14,comune soppresso Nave San Rocco
+022252,Borgo d'Anaunia,TN,948,3870,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Castelfondo
+022253,Novella,TN,792,3626,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Brez
+022254,Ville di Fiemme,TN,1086,4162,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Carano
 023001,Affi,VR,191,2607,E,15 ottobre,15 aprile,14,tabella A
 023002,Albaredo d'Adige,VR,24,2432,E,15 ottobre,15 aprile,14,tabella A
 023003,Angiari,VR,17,2325,E,15 ottobre,15 aprile,14,tabella A
@@ -3050,7 +3050,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 023011,Bosco Chiesanuova,VR,1106,4089,F,nessuna limitazione,nessuna limitazione,24,tabella A
 023012,Bovolone,VR,24,2336,E,15 ottobre,15 aprile,14,tabella A
 023013,Brentino Belluno,VR,137,2520,E,15 ottobre,15 aprile,14,tabella A
-023014,Brenzone sul Garda,VR,,,,,,,
+023014,Brenzone sul Garda,VR,69,2099,D,1 novembre,15 aprile,12,tabella A (Brenzone)
 023015,Bussolengo,VR,127,2400,E,15 ottobre,15 aprile,14,tabella A
 023016,Buttapietra,VR,38,2359,E,15 ottobre,15 aprile,14,tabella A
 023017,Caldiero,VR,44,2369,E,15 ottobre,15 aprile,14,tabella A
@@ -3066,7 +3066,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 023027,Cologna Veneta,VR,24,2432,E,15 ottobre,15 aprile,14,tabella A
 023028,Colognola ai Colli,VR,177,2427,E,15 ottobre,15 aprile,14,tabella A
 023029,Concamarise,VR,20,2330,E,15 ottobre,15 aprile,14,tabella A
-023030,Costermano sul Garda,VR,,,,,,,
+023030,Costermano sul Garda,VR,237,2682,E,15 ottobre,15 aprile,14,tabella A (Costermano)
 023031,Dolcè,VR,115,2484,E,15 ottobre,15 aprile,14,tabella A
 023032,Erbè,VR,22,2391,E,15 ottobre,15 aprile,14,tabella A
 023033,Erbezzo,VR,1118,4109,F,nessuna limitazione,nessuna limitazione,24,tabella A
@@ -3088,7 +3088,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 023049,Montecchia di Crosara,VR,87,2439,E,15 ottobre,15 aprile,14,tabella A
 023050,Monteforte d'Alpone,VR,38,2359,E,15 ottobre,15 aprile,14,tabella A
 023051,Mozzecane,VR,47,2492,E,15 ottobre,15 aprile,14,tabella A
-023052,Negrar di Valpolicella,VR,,,,,,,
+023052,Negrar di Valpolicella,VR,190,2605,E,15 ottobre,15 aprile,14,tabella A (Negrar)
 023053,Nogara,VR,18,2327,E,15 ottobre,15 aprile,14,tabella A
 023054,Nogarole Rocca,VR,37,2358,E,15 ottobre,15 aprile,14,tabella A
 023055,Oppeano,VR,26,2340,E,15 ottobre,15 aprile,14,tabella A
@@ -3242,11 +3242,11 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 024120,Zermeghedo,VI,84,2376,E,15 ottobre,15 aprile,14,tabella A
 024121,Zovencedo,VI,276,2693,E,15 ottobre,15 aprile,14,tabella A
 024122,Zugliano,VI,154,2440,E,15 ottobre,15 aprile,14,tabella A
-024123,Val Liona,VI,,,,,,,
-024124,Barbarano Mossano,VI,,,,,,,
-024125,Valbrenta,VI,,,,,,,
-024126,Colceresa,VI,,,,,,,
-024127,Lusiana Conco,VI,,,,,,,
+024123,Val Liona,VI,36,2297,E,15 ottobre,15 aprile,14,comune soppresso Grancona
+024124,Barbarano Mossano,VI,72,2337,E,15 ottobre,15 aprile,14,comune soppresso Barbarano Vicentino
+024125,Valbrenta,VI,141,2491,E,15 ottobre,15 aprile,14,comune soppresso Campolongo sul Brenta
+024126,Colceresa,VI,103,2407,E,15 ottobre,15 aprile,14,comune soppresso Mason Vicentino
+024127,Lusiana Conco,VI,830,3656,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Conco
 024128,Sovizzo,VI,44,2380,E,15 ottobre,15 aprile,14,tabella A
 025001,Agordo,BL,611,3376,F,nessuna limitazione,nessuna limitazione,24,tabella A
 025003,Alleghe,BL,979,3874,F,nessuna limitazione,nessuna limitazione,24,tabella A
@@ -3304,10 +3304,10 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 025067,Voltago Agordino,BL,858,3971,F,nessuna limitazione,nessuna limitazione,24,tabella A
 025069,Zoppè di Cadore,BL,1460,4891,F,nessuna limitazione,nessuna limitazione,24,tabella A
 025071,Longarone,BL,473,3331,F,nessuna limitazione,nessuna limitazione,24,tabella A
-025072,Alpago,BL,,,,,,,
-025073,Val di Zoldo,BL,,,,,,,
-025074,Borgo Valbelluna,BL,,,,,,,
-025075,Setteville,BL,,,,,,,
+025072,Alpago,BL,395,3053,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Farra d'Alpago
+025073,Val di Zoldo,BL,848,3956,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Forno di Zoldo
+025074,Borgo Valbelluna,BL,262,2998,E,15 ottobre,15 aprile,14,comune soppresso Lentiai
+025075,Setteville,BL,308,3071,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Alano di Piave
 026001,Altivole,TV,88,2476,E,15 ottobre,15 aprile,14,tabella A
 026002,Arcade,TV,61,2441,E,15 ottobre,15 aprile,14,tabella A
 026003,Asolo,TV,190,2662,E,15 ottobre,15 aprile,14,tabella A
@@ -3401,7 +3401,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 026093,Volpago del Montello,TV,94,2436,E,15 ottobre,15 aprile,14,tabella A
 026094,Zenson di Piave,TV,7,2393,E,15 ottobre,15 aprile,14,tabella A
 026095,Zero Branco,TV,18,2411,E,15 ottobre,15 aprile,14,tabella A
-026096,Pieve del Grappa,TV,,,,,,,
+026096,Pieve del Grappa,TV,300,2818,E,15 ottobre,15 aprile,14,comune soppresso Crespano del Grappa
 027001,Annone Veneto,VE,9,2649,E,15 ottobre,15 aprile,14,tabella A
 027002,Campagna Lupia,VE,3,2383,E,15 ottobre,15 aprile,14,tabella A
 027003,Campolongo Maggiore,VE,3,2429,E,15 ottobre,15 aprile,14,tabella A
@@ -3544,9 +3544,9 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 028103,Villafranca Padovana,PD,22,2368,E,15 ottobre,15 aprile,14,tabella A
 028104,Villanova di Camposampiero,PD,12,2467,E,15 ottobre,15 aprile,14,tabella A
 028105,Vo',PD,19,2487,E,15 ottobre,15 aprile,14,tabella A
-028106,Due Carrare,PD,,,,,,,
-028107,Borgo Veneto,PD,,,,,,,
-028108,Santa Caterina d'Este,PD,,,,,,,
+028106,Due Carrare,PD,9,2344,E,15 ottobre,15 aprile,14,comune soppresso Carrara San Giorgio
+028107,Borgo Veneto,PD,12,2487,E,15 ottobre,15 aprile,14,comune soppresso Megliadino San Fidenzio
+028108,Santa Caterina d'Este,PD,11,2421,E,15 ottobre,15 aprile,14,comune soppresso Vighizzolo d'Este
 029001,Adria,RO,4,2466,E,15 ottobre,15 aprile,14,tabella A
 029002,Ariano nel Polesine,RO,2,2347,E,15 ottobre,15 aprile,14,tabella A
 029003,Arquà Polesine,RO,8,2466,E,15 ottobre,15 aprile,14,tabella A
@@ -3596,7 +3596,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 029049,Villamarzana,RO,7,2466,E,15 ottobre,15 aprile,14,tabella A
 029050,Villanova del Ghebbo,RO,11,2410,E,15 ottobre,15 aprile,14,tabella A
 029051,Villanova Marchesana,RO,3,2347,E,15 ottobre,15 aprile,14,tabella A
-029052,Porto Viro,RO,,,,,,,
+029052,Porto Viro,RO,1,2276,E,15 ottobre,15 aprile,14,comune soppresso Donada
 030001,Aiello del Friuli,UD,18,2268,E,15 ottobre,15 aprile,14,tabella A
 030002,Amaro,UD,296,2714,E,15 ottobre,15 aprile,14,tabella A
 030003,Ampezzo,UD,560,3405,F,nessuna limitazione,nessuna limitazione,24,tabella A
@@ -3726,11 +3726,11 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 030135,Visco,UD,24,2278,E,15 ottobre,15 aprile,14,tabella A
 030136,Zuglio,UD,429,3226,F,nessuna limitazione,nessuna limitazione,24,tabella A
 030137,Forgaria nel Friuli,UD,270,2613,E,15 ottobre,15 aprile,14,tabella A
-030138,Campolongo Tapogliano,UD,,,,,,,
-030188,Rivignano Teor,UD,,,,,,,
+030138,Campolongo Tapogliano,UD,16,2264,E,15 ottobre,15 aprile,14,comune soppresso Campolongo al Torre
+030188,Rivignano Teor,UD,13,2413,E,15 ottobre,15 aprile,14,comune soppresso Rivignano
 030189,Sappada,UD,1218,4736,F,nessuna limitazione,nessuna limitazione,24,tabella A
-030190,Fiumicello Villa Vicentina,UD,,,,,,,
-030191,Treppo Ligosullo,UD,,,,,,,
+030190,Fiumicello Villa Vicentina,UD,6,2246,E,15 ottobre,15 aprile,14,comune soppresso Fiumicello
+030191,Treppo Ligosullo,UD,949,3680,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Ligosullo
 031001,Capriva del Friuli,GO,49,2288,E,15 ottobre,15 aprile,14,tabella A
 031002,Cormons,GO,56,2283,E,15 ottobre,15 aprile,14,tabella A
 031003,Doberdò del Lago,GO,92,2365,E,15 ottobre,15 aprile,14,tabella A
@@ -3759,7 +3759,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 032001,Duino Aurisina,TS,144,2411,E,15 ottobre,15 aprile,14,tabella A
 032002,Monrupino,TS,418,3341,F,nessuna limitazione,nessuna limitazione,24,tabella A
 032003,Muggia,TS,3,2104,E,15 ottobre,15 aprile,14,tabella A
-032004,San Dorligo della Valle,TS,,,,,,,
+032004,San Dorligo della Valle,TS,106,2282,E,15 ottobre,15 aprile,14,tabella A (San Dorligo della Valle-Dolina)
 032005,Sgonico,TS,278,2866,E,15 ottobre,15 aprile,14,tabella A
 032006,Trieste,TS,2,2102,E,15 ottobre,15 aprile,14,tabella A
 093001,Andreis,PN,455,3154,F,nessuna limitazione,nessuna limitazione,24,tabella A
@@ -3811,7 +3811,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 093050,Vivaro,PN,138,2597,E,15 ottobre,15 aprile,14,tabella A
 093051,Zoppola,PN,36,2481,E,15 ottobre,15 aprile,14,tabella A
 093052,Vajont,PN,287,2857,E,15 ottobre,15 aprile,14,tabella A
-093053,Valvasone Arzene,PN,,,,,,,
+093053,Valvasone Arzene,PN,60,2502,E,15 ottobre,15 aprile,14,comune soppresso Arzene
 008001,Airole,IM,149,1706,D,1 novembre,15 aprile,12,tabella A
 008002,Apricale,IM,273,2015,D,1 novembre,15 aprile,12,tabella A
 008003,Aquila d'Arroscia,IM,,,,,,,
@@ -3877,7 +3877,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 008065,Ventimiglia,IM,9,1119,C,15 novembre,31 marzo,10,tabella A
 008066,Vessalico,IM,192,2220,E,15 ottobre,15 aprile,14,tabella A
 008067,Villa Faraldi,IM,336,1992,D,1 novembre,15 aprile,12,tabella A
-008068,Montalto Carpasio,IM,,,,,,,
+008068,Montalto Carpasio,IM,720,2958,E,15 ottobre,15 aprile,14,comune soppresso Carpasio
 009001,Alassio,SV,6,1206,C,15 novembre,31 marzo,10,tabella A
 009002,Albenga,SV,5,1203,C,15 novembre,31 marzo,10,tabella A
 009003,Albissola Marina,SV,,,,,,,
@@ -4091,7 +4091,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 033046,Villanova sull'Arda,PC,42,2385,E,15 ottobre,15 aprile,14,tabella A
 033047,Zerba,PC,906,3449,F,nessuna limitazione,nessuna limitazione,24,tabella A
 033048,Ziano Piacentino,PC,220,2739,E,15 ottobre,15 aprile,14,tabella A
-033049,Alta Val Tidone,PC,,,,,,,
+033049,Alta Val Tidone,PC,364,2816,E,15 ottobre,15 aprile,14,comune soppresso Caminata
 034001,Albareto,PR,512,3015,F,nessuna limitazione,nessuna limitazione,24,tabella A
 034002,Bardi,PR,625,3257,F,nessuna limitazione,nessuna limitazione,24,tabella A
 034003,Bedonia,PR,500,3000,E,15 ottobre,15 aprile,14,tabella A
@@ -4133,9 +4133,9 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 034044,Valmozzola,PR,565,3180,F,nessuna limitazione,nessuna limitazione,24,tabella A
 034045,Varano de' Melegari,PR,190,2700,E,15 ottobre,15 aprile,14,tabella A
 034046,Varsi,PR,412,2984,E,15 ottobre,15 aprile,14,tabella A
-034049,Sissa Trecasali,PR,,,,,,,
-034050,Polesine Zibello,PR,,,,,,,
-034051,Sorbolo Mezzani,PR,,,,,,,
+034049,Sissa Trecasali,PR,32,2498,E,15 ottobre,15 aprile,14,comune soppresso Sissa
+034050,Polesine Zibello,PR,36,2377,E,15 ottobre,15 aprile,14,comune soppresso Polesine Parmense
+034051,Sorbolo Mezzani,PR,27,2439,E,15 ottobre,15 aprile,14,comune soppresso Mezzani
 035001,Albinea,RE,166,2408,E,15 ottobre,15 aprile,14,tabella A
 035002,Bagnolo in Piano,RE,32,2522,E,15 ottobre,15 aprile,14,tabella A
 035003,Baiso,RE,542,2953,E,15 ottobre,15 aprile,14,tabella A
@@ -4177,7 +4177,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 035043,Vezzano sul Crostolo,RE,162,2503,E,15 ottobre,15 aprile,14,tabella A
 035044,Viano,RE,275,2642,E,15 ottobre,15 aprile,14,tabella A
 035045,Villa Minozzo,RE,680,3153,F,nessuna limitazione,nessuna limitazione,24,tabella A
-035046,Ventasso,RE,,,,,,,
+035046,Ventasso,RE,855,3235,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Busana
 036001,Bastiglia,MO,27,2247,E,15 ottobre,15 aprile,14,tabella A
 036002,Bomporto,MO,25,2244,E,15 ottobre,15 aprile,14,tabella A
 036003,Campogalliano,MO,43,2271,E,15 ottobre,15 aprile,14,tabella A
@@ -4278,8 +4278,8 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 037057,Sasso Marconi,BO,128,2339,E,15 ottobre,15 aprile,14,tabella A
 037059,Vergato,BO,193,2431,E,15 ottobre,15 aprile,14,tabella A
 037060,Zola Predosa,BO,74,2408,E,15 ottobre,15 aprile,14,tabella A
-037061,Valsamoggia,BO,,,,,,,
-037062,Alto Reno Terme,BO,,,,,,,
+037061,Valsamoggia,BO,93,2315,E,15 ottobre,15 aprile,14,comune soppresso Bazzano
+037062,Alto Reno Terme,BO,493,2577,E,15 ottobre,15 aprile,14,comune soppresso Granaglione
 038001,Argenta,FE,4,2414,E,15 ottobre,15 aprile,14,tabella A
 038003,Bondeno,FE,11,2281,E,15 ottobre,15 aprile,14,tabella A
 038004,Cento,FE,15,2294,E,15 ottobre,15 aprile,14,tabella A
@@ -4297,10 +4297,10 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 038022,Vigarano Mainarda,FE,10,2327,E,15 ottobre,15 aprile,14,tabella A
 038023,Voghiera,FE,7,2276,E,15 ottobre,15 aprile,14,tabella A
 038025,Goro,FE,1,2269,E,15 ottobre,15 aprile,14,tabella A
-038027,Fiscaglia,FE,,,,,,,
-038028,Terre del Reno,FE,,,,,,,
-038029,Riva del Po,FE,,,,,,,
-038030,Tresignana,FE,,,,,,,
+038027,Fiscaglia,FE,2,2270,E,15 ottobre,15 aprile,14,comune soppresso Massa Fiscaglia
+038028,Terre del Reno,FE,14,2284,E,15 ottobre,15 aprile,14,comune soppresso Mirabello
+038029,Riva del Po,FE,2,2346,E,15 ottobre,15 aprile,14,comune soppresso Berra
+038030,Tresignana,FE,3,2272,E,15 ottobre,15 aprile,14,comune soppresso Formignana
 039001,Alfonsine,RA,6,2416,E,15 ottobre,15 aprile,14,tabella A
 039002,Bagnacavallo,RA,11,2466,E,15 ottobre,15 aprile,14,tabella A
 039003,Bagnara di Romagna,RA,22,2262,E,15 ottobre,15 aprile,14,tabella A
@@ -4372,8 +4372,8 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 099025,San Leo,RN,589,2549,E,15 ottobre,15 aprile,14,tabella A
 099026,Sant'Agata Feltria,RN,607,2563,E,15 ottobre,15 aprile,14,tabella A
 099027,Talamello,RN,386,2384,E,15 ottobre,15 aprile,14,tabella A
-099028,Poggio Torriana,RN,,,,,,,
-099029,Montescudo-Monte Colombo,RN,,,,,,,
+099028,Poggio Torriana,RN,155,2351,E,15 ottobre,15 aprile,14,comune soppresso Poggio Berni
+099029,Montescudo-Monte Colombo,RN,328,2559,E,15 ottobre,15 aprile,14,comune soppresso Monte Colombo
 099030,Montecopiolo,RN,915,2813,E,15 ottobre,15 aprile,14,tabella A
 099031,Sassofeltrio,RN,466,2365,E,15 ottobre,15 aprile,14,tabella A
 045001,Aulla,MS,64,1658,D,1 novembre,15 aprile,12,tabella A
@@ -4424,8 +4424,8 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 046033,Viareggio,LU,2,1416,D,1 novembre,15 aprile,12,tabella A
 046034,Villa Basilica,LU,330,2924,E,15 ottobre,15 aprile,14,tabella A
 046035,Villa Collemandina,LU,549,2792,E,15 ottobre,15 aprile,14,tabella A
-046036,Fabbriche di Vergemoli,LU,,,,,,,
-046037,Sillano Giuncugnano,LU,,,,,,,
+046036,Fabbriche di Vergemoli,LU,349,2360,E,15 ottobre,15 aprile,14,comune soppresso Fabbriche di Vallico
+046037,Sillano Giuncugnano,LU,834,3408,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Giuncugnano
 047002,Agliana,PT,42,1737,D,1 novembre,15 aprile,12,tabella A
 047003,Buggiano,PT,41,1812,D,1 novembre,15 aprile,12,tabella A
 047005,Lamporecchio,PT,56,1705,D,1 novembre,15 aprile,12,tabella A
@@ -4444,8 +4444,8 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 047020,Serravalle Pistoiese,PT,182,2010,D,1 novembre,15 aprile,12,tabella A
 047021,Uzzano,PT,50,1837,D,1 novembre,15 aprile,12,tabella A
 047022,Chiesina Uzzanese,PT,20,1695,D,1 novembre,15 aprile,12,tabella A
-047023,Abetone Cutigliano,PT,,,,,,,
-047024,San Marcello Piteglio,PT,,,,,,,
+047023,Abetone Cutigliano,PT,1388,4130,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Abetone
+047024,San Marcello Piteglio,PT,698,2933,E,15 ottobre,15 aprile,14,comune soppresso Piteglio
 048001,Bagno a Ripoli,FI,75,1854,D,1 novembre,15 aprile,12,tabella A
 048002,Barberino di Mugello,FI,270,2178,E,15 ottobre,15 aprile,14,tabella A
 048004,Borgo San Lorenzo,FI,193,2122,E,15 ottobre,15 aprile,14,tabella A
@@ -4484,9 +4484,9 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 048046,Vaglia,FI,290,2209,E,15 ottobre,15 aprile,14,tabella A
 048049,Vicchio,FI,203,2137,E,15 ottobre,15 aprile,14,tabella A
 048050,Vinci,FI,97,1765,D,1 novembre,15 aprile,12,tabella A
-048052,Figline e Incisa Valdarno,FI,,,,,,,
-048053,Scarperia e San Piero,FI,,,,,,,
-048054,Barberino Tavarnelle,FI,,,,,,,
+048052,Figline e Incisa Valdarno,FI,126,1925,D,1 novembre,15 aprile,12,comune soppresso Figline Valdarno
+048053,Scarperia e San Piero,FI,212,2151,E,15 ottobre,15 aprile,14,comune soppresso San Piero a Sieve
+048054,Barberino Tavarnelle,FI,373,2337,E,15 ottobre,15 aprile,14,comune soppresso Barberino Val d'Elsa
 049001,Bibbona,LI,80,1417,D,1 novembre,15 aprile,12,tabella A
 049002,Campiglia Marittima,LI,231,1865,D,1 novembre,15 aprile,12,tabella A
 049003,Campo nell'Elba,LI,2,1057,C,15 novembre,31 marzo,10,tabella A
@@ -4505,7 +4505,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 049018,San Vincenzo,LI,5,1051,C,15 novembre,31 marzo,10,tabella A
 049019,Sassetta,LI,330,1897,D,1 novembre,15 aprile,12,tabella A
 049020,Suvereto,LI,90,1162,C,15 novembre,31 marzo,10,tabella A
-049021,Rio,LI,,,,,,,
+049021,Rio,LI,51,1033,C,15 novembre,31 marzo,10,comune soppresso Rio Marina
 050001,Bientina,PI,10,1856,D,1 novembre,15 aprile,12,tabella A
 050002,Buti,PI,85,1674,D,1 novembre,15 aprile,12,tabella A
 050003,Calci,PI,50,1628,D,1 novembre,15 aprile,12,tabella A
@@ -4541,8 +4541,8 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 050037,Vecchiano,PI,5,1600,D,1 novembre,15 aprile,12,tabella A
 050038,Vicopisano,PI,12,1858,D,1 novembre,15 aprile,12,tabella A
 050039,Volterra,PI,531,2217,E,15 ottobre,15 aprile,14,tabella A
-050040,Casciana Terme Lari,PI,,,,,,,
-050041,Crespina Lorenzana,PI,,,,,,,
+050040,Casciana Terme Lari,PI,125,1747,D,1 novembre,15 aprile,12,comune soppresso Casciana Terme
+050041,Crespina Lorenzana,PI,86,1696,D,1 novembre,15 aprile,12,comune soppresso Crespina
 051001,Anghiari,AR,429,2384,E,15 ottobre,15 aprile,14,tabella A
 051002,Arezzo,AR,296,2104,E,15 ottobre,15 aprile,14,tabella A
 051003,Badia Tedalda,AR,700,2713,E,15 ottobre,15 aprile,14,tabella A
@@ -4576,9 +4576,9 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 051037,Subbiano,AR,266,2041,D,1 novembre,15 aprile,12,tabella A
 051038,Talla,AR,348,2168,E,15 ottobre,15 aprile,14,tabella A
 051039,Terranuova Bracciolini,AR,156,1971,D,1 novembre,15 aprile,12,tabella A
-051040,Castelfranco Piandiscò,AR,,,,,,,
-051041,Pratovecchio Stia,AR,,,,,,,
-051042,Laterina Pergine Valdarno,AR,,,,,,,
+051040,Castelfranco Piandiscò,AR,281,2064,D,1 novembre,15 aprile,12,comune soppresso Castelfranco di Sopra
+051041,Pratovecchio Stia,AR,420,2234,E,15 ottobre,15 aprile,14,comune soppresso Pratovecchio
+051042,Laterina Pergine Valdarno,AR,240,2000,D,1 novembre,15 aprile,12,comune soppresso Laterina
 052001,Abbadia San Salvatore,SI,822,2994,E,15 ottobre,15 aprile,14,tabella A
 052002,Asciano,SI,200,1687,D,1 novembre,15 aprile,12,tabella A
 052003,Buonconvento,SI,147,1598,D,1 novembre,15 aprile,12,tabella A
@@ -4650,7 +4650,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 100006,Vaiano,PO,150,1993,D,1 novembre,15 aprile,12,tabella A
 100007,Vernio,PO,278,2190,E,15 ottobre,15 aprile,14,tabella A
 054001,Assisi,PG,424,2198,E,15 ottobre,15 aprile,14,tabella A
-054002,Bastia Umbra,PG,,,,,,,
+054002,Bastia Umbra,PG,202,1994,D,1 novembre,15 aprile,12,tabella A (Bastia)
 054003,Bettona,PG,353,2149,E,15 ottobre,15 aprile,14,tabella A
 054004,Bevagna,PG,210,2004,D,1 novembre,15 aprile,12,tabella A
 054005,Campello sul Clitunno,PG,290,2085,D,1 novembre,15 aprile,12,tabella A
@@ -4787,10 +4787,10 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 041065,Tavullia,PU,170,2209,E,15 ottobre,15 aprile,14,tabella A
 041066,Urbania,PU,273,2293,E,15 ottobre,15 aprile,14,tabella A
 041067,Urbino,PU,485,2545,E,15 ottobre,15 aprile,14,tabella A
-041068,Vallefoglia,PU,,,,,,,
-041069,Colli al Metauro,PU,,,,,,,
-041070,Terre Roveresche,PU,,,,,,,
-041071,Sassocorvaro Auditore,PU,,,,,,,
+041068,Vallefoglia,PU,293,2309,E,15 ottobre,15 aprile,14,comune soppresso Colbordolo
+041069,Colli al Metauro,PU,197,2231,E,15 ottobre,15 aprile,14,comune soppresso Montemaggiore al Metauro
+041070,Terre Roveresche,PU,319,2330,E,15 ottobre,15 aprile,14,comune soppresso Barchi
+041071,Sassocorvaro Auditore,PU,373,2290,E,15 ottobre,15 aprile,14,comune soppresso Auditore
 042001,Agugliano,AN,203,2064,D,1 novembre,15 aprile,12,tabella A
 042002,Ancona,AN,16,1688,D,1 novembre,15 aprile,12,tabella A
 042003,Arcevia,AN,553,2301,E,15 ottobre,15 aprile,14,tabella A
@@ -4837,7 +4837,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 042047,Serra San Quirico,AN,300,2040,D,1 novembre,15 aprile,12,tabella A
 042048,Sirolo,AN,125,1860,D,1 novembre,15 aprile,12,tabella A
 042049,Staffolo,AN,441,2234,E,15 ottobre,15 aprile,14,tabella A
-042050,Trecastelli,AN,,,,,,,
+042050,Trecastelli,AN,125,1823,D,1 novembre,15 aprile,12,comune soppresso Castel Colonna
 043002,Apiro,MC,516,2243,E,15 ottobre,15 aprile,14,tabella A
 043003,Appignano,MC,199,1879,D,1 novembre,15 aprile,12,tabella A
 043004,Belforte del Chienti,MC,347,2046,D,1 novembre,15 aprile,12,tabella A
@@ -4892,7 +4892,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 043055,Urbisaglia,MC,310,2002,D,1 novembre,15 aprile,12,tabella A
 043056,Ussita,MC,744,2510,E,15 ottobre,15 aprile,14,tabella A
 043057,Visso,MC,607,2350,E,15 ottobre,15 aprile,14,tabella A
-043058,Valfornace,MC,,,,,,,
+043058,Valfornace,MC,569,2305,E,15 ottobre,15 aprile,14,comune soppresso Fiordimonte
 044001,Acquasanta Terme,AP,392,2120,E,15 ottobre,15 aprile,14,tabella A
 044002,Acquaviva Picena,AP,359,2060,D,1 novembre,15 aprile,12,tabella A
 044005,Appignano del Tronto,AP,194,1635,D,1 novembre,15 aprile,12,tabella A
@@ -5073,7 +5073,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 057045,Morro Reatino,RI,745,2721,E,15 ottobre,15 aprile,14,tabella A
 057046,Nespolo,RI,886,2977,E,15 ottobre,15 aprile,14,tabella A
 057047,Orvinio,RI,840,2894,E,15 ottobre,15 aprile,14,tabella A
-057048,Paganico Sabino,RI,,,,,,,
+057048,Paganico Sabino,RI,720,2675,E,15 ottobre,15 aprile,14,tabella A (Paganico)
 057049,Pescorocchiano,RI,806,2832,E,15 ottobre,15 aprile,14,tabella A
 057050,Petrella Salto,RI,786,2652,E,15 ottobre,15 aprile,14,tabella A
 057051,Poggio Bustone,RI,756,2741,E,15 ottobre,15 aprile,14,tabella A
@@ -5531,7 +5531,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 068030,Pianella,PE,236,1414,D,1 novembre,15 aprile,12,tabella A
 068031,Picciano,PE,170,1526,D,1 novembre,15 aprile,12,tabella A
 068032,Pietranico,PE,590,2161,E,15 ottobre,15 aprile,14,tabella A
-068033,Popoli Terme,PE,,,,,,,
+068033,Popoli Terme,PE,254,1653,D,1 novembre,15 aprile,12,tabella A (Popoli)
 068034,Roccamorice,PE,520,2055,D,1 novembre,15 aprile,12,tabella A
 068035,Rosciano,PE,242,1621,D,1 novembre,15 aprile,12,tabella A
 068036,Salle,PE,450,1949,D,1 novembre,15 aprile,12,tabella A
@@ -5962,7 +5962,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 062071,Sant'Angelo a Cupolo,BN,459,1906,D,1 novembre,15 aprile,12,tabella A
 062072,Sassinoro,BN,545,2062,D,1 novembre,15 aprile,12,tabella A
 062073,Solopaca,BN,180,1398,C,15 novembre,31 marzo,10,tabella A
-062074,Telese Terme,BN,,,,,,,
+062074,Telese Terme,BN,55,1170,C,15 novembre,31 marzo,10,tabella A (Telese)
 062075,Tocco Caudio,BN,500,1980,D,1 novembre,15 aprile,12,tabella A
 062076,Torrecuso,BN,420,1835,D,1 novembre,15 aprile,12,tabella A
 062077,Vitulano,BN,430,1853,D,1 novembre,15 aprile,12,tabella A
@@ -6176,7 +6176,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 064118,Villanova del Battista,AV,742,2321,E,15 ottobre,15 aprile,14,tabella A
 064119,Volturara Irpina,AV,697,2319,E,15 ottobre,15 aprile,14,tabella A
 064120,Zungoli,AV,657,2255,E,15 ottobre,15 aprile,14,tabella A
-064121,Montoro,AV,,,,,,,
+064121,Montoro,AV,190,1353,C,15 novembre,31 marzo,10,comune soppresso Montoro Inferiore
 065001,Acerno,SA,727,2459,E,15 ottobre,15 aprile,14,tabella A
 065002,Agropoli,SA,24,1021,C,15 novembre,31 marzo,10,tabella A
 065003,Albanella,SA,205,1301,C,15 novembre,31 marzo,10,tabella A
@@ -6201,7 +6201,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 065022,Campagna,SA,410,1557,D,1 novembre,15 aprile,12,tabella A
 065023,Campora,SA,520,1848,D,1 novembre,15 aprile,12,tabella A
 065024,Cannalonga,SA,530,1827,D,1 novembre,15 aprile,12,tabella A
-065025,Capaccio Paestum,SA,,,,,,,
+065025,Capaccio Paestum,SA,419,1661,D,1 novembre,15 aprile,12,tabella A (Capaccio)
 065026,Casalbuono,SA,661,1975,D,1 novembre,15 aprile,12,tabella A
 065027,Casaletto Spartano,SA,400,1431,D,1 novembre,15 aprile,12,tabella A
 065028,Casal Velino,SA,170,1151,C,15 novembre,31 marzo,10,tabella A
@@ -6581,7 +6581,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 075095,San Cassiano,LE,90,1204,C,15 novembre,31 marzo,10,tabella A
 075096,Castro,LE,89,1243,C,15 novembre,31 marzo,10,tabella A
 075097,Porto Cesareo,LE,1,1154,C,15 novembre,31 marzo,10,tabella A
-075098,Presicce-Acquarica,LE,,,,,,,
+075098,Presicce-Acquarica,LE,110,1198,C,15 novembre,31 marzo,10,comune soppresso Acquarica del Capo
 110001,Andria,BT,151,1377,C,15 novembre,31 marzo,10,tabella A
 110002,Barletta,BT,15,1306,C,15 novembre,31 marzo,10,tabella A
 110003,Bisceglie,BT,16,1203,C,15 novembre,31 marzo,10,tabella A
@@ -6871,8 +6871,8 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 078153,Verbicaro,CS,428,1662,D,1 novembre,15 aprile,12,tabella A
 078154,Villapiana,CS,206,1371,C,15 novembre,31 marzo,10,tabella A
 078155,Zumpano,CS,429,1647,D,1 novembre,15 aprile,12,tabella A
-078156,Casali del Manco,CS,,,,,,,
-078157,Corigliano-Rossano,CS,,,,,,,
+078156,Casali del Manco,CS,647,2085,D,1 novembre,15 aprile,12,comune soppresso Casole Bruzio
+078157,Corigliano-Rossano,CS,210,1146,C,15 novembre,31 marzo,10,comune soppresso Corigliano Calabro
 079002,Albi,CZ,710,2319,E,15 ottobre,15 aprile,14,tabella A
 079003,Amaroni,CZ,378,1513,D,1 novembre,15 aprile,12,tabella A
 079004,Amato,CZ,480,1674,D,1 novembre,15 aprile,12,tabella A
@@ -6931,7 +6931,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 079114,San Pietro a Maida,CZ,355,1523,D,1 novembre,15 aprile,12,tabella A
 079115,San Pietro Apostolo,CZ,750,2324,E,15 ottobre,15 aprile,14,tabella A
 079116,San Sostene,CZ,470,1647,D,1 novembre,15 aprile,12,tabella A
-079117,Santa Caterina dello Ionio,CZ,,,,,,,
+079117,Santa Caterina dello Ionio,CZ,459,1191,C,15 novembre,31 marzo,10,tabella A (Santa Caterina dello Ionio e Marina)
 079118,Sant'Andrea Apostolo dello Ionio,CZ,312,1404,D,1 novembre,15 aprile,12,tabella A
 079122,San Vito sullo Ionio,CZ,404,1508,D,1 novembre,15 aprile,12,tabella A
 079123,Satriano,CZ,293,1275,C,15 novembre,31 marzo,10,tabella A
@@ -7129,7 +7129,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 102050,Zungri,VV,554,1912,D,1 novembre,15 aprile,12,tabella A
 081001,Alcamo,TP,258,1140,C,15 novembre,31 marzo,10,tabella A
 081002,Buseto Palizzolo,TP,249,1086,C,15 novembre,31 marzo,10,tabella A
-081003,Calatafimi-Segesta,TP,,,,,,,
+081003,Calatafimi-Segesta,TP,338,1230,C,15 novembre,31 marzo,10,tabella A (Calatafimi)
 081004,Campobello di Mazara,TP,110,1038,C,15 novembre,31 marzo,10,tabella A
 081005,Castellammare del Golfo,TP,26,820,B,1 dicembre,31 marzo,8,tabella A
 081006,Castelvetrano,TP,187,1055,C,15 novembre,31 marzo,10,tabella A
@@ -7737,7 +7737,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 095034,Nughedu Santa Vittoria,OR,496,1612,D,1 novembre,15 aprile,12,tabella A
 095035,Nurachi,OR,6,1055,C,15 novembre,31 marzo,10,tabella A
 095036,Nureci,OR,335,1406,D,1 novembre,15 aprile,12,tabella A
-095037,Ollastra,OR,,,,,,,
+095037,Ollastra,OR,23,1006,C,15 novembre,31 marzo,10,tabella A (Ollastra Simaxis)
 095038,Oristano,OR,9,1059,C,15 novembre,31 marzo,10,tabella A
 095039,Palmas Arborea,OR,4,1053,C,15 novembre,31 marzo,10,tabella A
 095040,Pau,OR,315,1380,C,15 novembre,31 marzo,10,tabella A
