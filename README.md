@@ -1,0 +1,29 @@
+# clima-portale-immobiliare
+
+Zone climatiche e gradi giorno di tutti i comuni italiani, collegati ai codici Istat attuali.
+
+Per chi compra o affitta: i gradi giorno misurano quanto freddo fa durante l'anno, e quindi quanto si spende per scaldare casa. La zona climatica (A-F) stabilisce anche il periodo e le ore in cui si può accendere il riscaldamento.
+
+## File
+
+| File | Contenuto |
+|---|---|
+| `dati/zone_climatiche.csv` | Per ogni comune: codice Istat, sigla della provincia, altitudine della casa comunale, gradi giorno, zona climatica, periodo di accensione del riscaldamento e ore giornaliere massime |
+| `fonti/tabella_A_DPR_412_1993_agg_2009.pdf` | Tabella A allegata al D.P.R. 412/1993, aggiornata al 31 ottobre 2009 |
+
+La colonna `fonte` vale `tabella A` per i comuni presenti nella tabella. I comuni nati da fusioni dopo il 2009 non compaiono nella tabella: ricevono i valori di uno dei comuni soppressi da cui sono nati (indicato nella colonna).
+
+| Zona | Gradi giorno | Accensione | Ore al giorno |
+|---|---|---|---|
+| A | fino a 600 | 1 dicembre - 15 marzo | 6 |
+| B | 601 - 900 | 1 dicembre - 31 marzo | 8 |
+| C | 901 - 1.400 | 15 novembre - 31 marzo | 10 |
+| D | 1.401 - 2.100 | 1 novembre - 15 aprile | 12 |
+| E | 2.101 - 3.000 | 15 ottobre - 15 aprile | 14 |
+| F | oltre 3.000 | nessuna limitazione | - |
+
+## Aggiornamento
+
+La tabella cambia di rado (solo con decreti che la modificano). Il workflow `zone_climatiche.yml` la ricollega ogni mese all'elenco aggiornato dei comuni Istat, così fusioni e nuovi codici restano allineati.
+
+Fonte: D.P.R. 26 agosto 1993, n. 412, Tabella A e successive modifiche.
