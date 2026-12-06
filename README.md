@@ -1,4 +1,4 @@
-# clima-portale-immobiliare
+# clima-portale
 
 Zone climatiche e gradi giorno di tutti i comuni italiani, collegati ai codici Istat attuali.
 
