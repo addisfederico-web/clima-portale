@@ -29,9 +29,14 @@ VARIAZIONI = "https://www.istat.it/storage/codici-unita-amministrative/Elenco-co
 ESERCIZIO = {"A": ("1 dicembre", "15 marzo", 6), "B": ("1 dicembre", "31 marzo", 8),
              "C": ("15 novembre", "31 marzo", 10), "D": ("1 novembre", "15 aprile", 12),
              "E": ("15 ottobre", "15 aprile", 14), "F": ("nessuna limitazione", "nessuna limitazione", 24)}
+# comuni nati dopo il 2009 per distacco da un altro comune (non presenti negli elenchi Istat dei soppressi):
+# si usa il comune da cui sono stati staccati o di cui hanno preso il posto
+ORIGINE = {"Mappano": ("Caselle Torinese", "TO"), "Baranzate": ("Bollate", "MI"),
+           "Cavallino-Treporti": ("Venezia", "VE"), "Luni": ("Ortonovo", "SP"), "Fonte Nuova": ("Mentana", "RM"),
+           "Misiliscemi": ("Trapani", "TP"), "Padru": ("Buddusò", ""), "San Teodoro": ("San Teodoro", "NU")}
 # sigle cambiate dopo il 2009 (sigla attuale -> sigla nella tabella)
 SIGLE_STORICHE = {"PU": "PS"}
-RIGA = re.compile(r"^\s*(?:[A-Z][A-Z' ]+?\s{2,})?([A-Z]{2})\s+(.+?)\s+(\d{1,4})\s+(\d{2,5})\s+([A-F])\s*$")
+RIGA = re.compile(r"^\s*(?:[A-Z][A-Z' ]+?\s{2,})?([A-Z]{2})\s+(.+?)\s+(-?\d{1,4})\s+(\d{2,5})\s+([A-F])\s*$")
 
 
 def norm(s: str) -> str:
@@ -122,6 +127,11 @@ def main() -> int:
                                     difflib.SequenceMatcher(None, k, simili[1]).ratio() + 0.05):
                 r = nomi[simili[0]]
                 fonte = f"tabella A ({r['comune']})"
+        if r is None and c["comune"] in ORIGINE:
+            vecchio, sigla = ORIGINE[c["comune"]]
+            r = per_nome_sigla.get((norm(vecchio), sigla)) or ((per_nome.get(norm(vecchio)) or [None])[0])
+            if r:
+                fonte = f"comune di origine {vecchio}"
         if r is None:
             mancanti.append(c["comune"])
             righe.append([c["codice_istat"], c["comune"], c["sigla"], "", "", "", "", "", "", ""])
