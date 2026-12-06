@@ -239,7 +239,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 001242,San Germano Chisone,TO,486,3083,F,nessuna limitazione,nessuna limitazione,24,tabella A
 001243,San Gillio,TO,320,2834,E,15 ottobre,15 aprile,14,tabella A
 001244,San Giorgio Canavese,TO,300,2594,E,15 ottobre,15 aprile,14,tabella A
-001245,San Giorio di Susa,TO,,,,,,,
+001245,San Giorio di Susa,TO,420,3013,F,nessuna limitazione,nessuna limitazione,24,tabella A (San Giorgio di Susa)
 001246,San Giusto Canavese,TO,264,2750,E,15 ottobre,15 aprile,14,tabella A
 001247,San Martino Canavese,TO,385,2722,E,15 ottobre,15 aprile,14,tabella A
 001248,San Maurizio Canavese,TO,317,2830,E,15 ottobre,15 aprile,14,tabella A
@@ -540,7 +540,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 004060,Celle di Macra,CN,1270,3890,F,nessuna limitazione,nessuna limitazione,24,tabella A
 004061,Centallo,CN,426,2946,E,15 ottobre,15 aprile,14,tabella A
 004062,Ceresole Alba,CN,301,2628,E,15 ottobre,15 aprile,14,tabella A
-004063,Cerretto Langhe,CN,,,,,,,
+004063,Cerretto Langhe,CN,687,3167,F,nessuna limitazione,nessuna limitazione,24,tabella A (Cerreto Langhe)
 004064,Cervasca,CN,578,3066,F,nessuna limitazione,nessuna limitazione,24,tabella A
 004065,Cervere,CN,304,2631,E,15 ottobre,15 aprile,14,tabella A
 004066,Ceva,CN,376,2781,E,15 ottobre,15 aprile,14,tabella A
@@ -1825,7 +1825,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 016080,Colzate,BG,424,2672,E,15 ottobre,15 aprile,14,tabella A
 016081,Comun Nuovo,BG,188,2516,E,15 ottobre,15 aprile,14,tabella A
 016082,Corna Imagna,BG,736,3115,F,nessuna limitazione,nessuna limitazione,24,tabella A
-016083,Cortenuova,BG,,,,,,,
+016083,Cortenuova,BG,133,2383,E,15 ottobre,15 aprile,14,tabella A (Cortenova)
 016084,Costa di Mezzate,BG,218,2489,E,15 ottobre,15 aprile,14,tabella A
 016085,Costa Valle Imagna,BG,1014,3509,F,nessuna limitazione,nessuna limitazione,24,tabella A
 016086,Costa Volpino,BG,248,2403,E,15 ottobre,15 aprile,14,tabella A
@@ -1982,7 +1982,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 016244,Zandobbio,BG,278,2464,E,15 ottobre,15 aprile,14,tabella A
 016245,Zanica,BG,208,2475,E,15 ottobre,15 aprile,14,tabella A
 016246,Zogno,BG,334,2544,E,15 ottobre,15 aprile,14,tabella A
-016247,Costa Serina,BG,,,,,,,
+016247,Costa Serina,BG,868,3302,F,nessuna limitazione,nessuna limitazione,24,tabella A (Costa di Serina)
 016248,Algua,BG,432,2785,E,15 ottobre,15 aprile,14,tabella A
 016249,Cornalba,BG,893,3338,F,nessuna limitazione,nessuna limitazione,24,tabella A
 016250,Medolago,BG,246,2419,E,15 ottobre,15 aprile,14,tabella A
@@ -2145,7 +2145,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 017155,Prevalle,BS,186,2355,E,15 ottobre,15 aprile,14,tabella A
 017156,Provaglio d'Iseo,BS,230,2538,E,15 ottobre,15 aprile,14,tabella A
 017157,Provaglio Val Sabbia,BS,678,3179,F,nessuna limitazione,nessuna limitazione,24,tabella A
-017158,Puegnago del Garda,BS,,,,,,,
+017158,Puegnago del Garda,BS,224,2530,E,15 ottobre,15 aprile,14,tabella A (Puegnago sul Garda)
 017159,Quinzano d'Oglio,BS,65,2389,E,15 ottobre,15 aprile,14,tabella A
 017160,Remedello,BS,47,2278,E,15 ottobre,15 aprile,14,tabella A
 017161,Rezzato,BS,147,2329,E,15 ottobre,15 aprile,14,tabella A
@@ -3203,7 +3203,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 024076,Pedemonte,VI,446,2973,E,15 ottobre,15 aprile,14,tabella A
 024077,Pianezze,VI,176,2528,E,15 ottobre,15 aprile,14,tabella A
 024078,Piovene Rocchette,VI,279,2751,E,15 ottobre,15 aprile,14,tabella A
-024079,Pojana Maggiore,VI,,,,,,,
+024079,Pojana Maggiore,VI,14,2451,E,15 ottobre,15 aprile,14,tabella A
 024080,Posina,VI,554,3159,F,nessuna limitazione,nessuna limitazione,24,tabella A
 024081,Pove del Grappa,VI,163,2525,E,15 ottobre,15 aprile,14,tabella A
 024082,Pozzoleone,VI,56,2400,E,15 ottobre,15 aprile,14,tabella A
@@ -3420,7 +3420,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 027016,Fossalta di Portogruaro,VE,8,2649,E,15 ottobre,15 aprile,14,tabella A
 027017,Fossò,VE,7,2432,E,15 ottobre,15 aprile,14,tabella A
 027018,Gruaro,VE,10,2649,E,15 ottobre,15 aprile,14,tabella A
-027019,Jesolo,VE,,,,,,,
+027019,Jesolo,VE,2,2345,E,15 ottobre,15 aprile,14,tabella A
 027020,Marcon,VE,5,2541,E,15 ottobre,15 aprile,14,tabella A
 027021,Martellago,VE,12,2453,E,15 ottobre,15 aprile,14,tabella A
 027022,Meolo,VE,4,2447,E,15 ottobre,15 aprile,14,tabella A
@@ -3437,7 +3437,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 027033,San Donà di Piave,VE,3,2348,E,15 ottobre,15 aprile,14,tabella A
 027034,San Michele al Tagliamento,VE,7,2649,E,15 ottobre,15 aprile,14,tabella A
 027035,Santa Maria di Sala,VE,13,2467,E,15 ottobre,15 aprile,14,tabella A
-027036,San Stino di Livenza,VE,,,,,,,
+027036,San Stino di Livenza,VE,6,2649,E,15 ottobre,15 aprile,14,tabella A (Santo Stino di Livenza)
 027037,Scorzè,VE,16,2527,E,15 ottobre,15 aprile,14,tabella A
 027038,Spinea,VE,6,2541,E,15 ottobre,15 aprile,14,tabella A
 027039,Stra,VE,9,2423,E,15 ottobre,15 aprile,14,tabella A
@@ -3609,7 +3609,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 030010,Bertiolo,UD,33,2449,E,15 ottobre,15 aprile,14,tabella A
 030011,Bicinicco,UD,36,2454,E,15 ottobre,15 aprile,14,tabella A
 030012,Bordano,UD,224,2585,E,15 ottobre,15 aprile,14,tabella A
-030013,Buja,UD,,,,,,,
+030013,Buja,UD,215,2497,E,15 ottobre,15 aprile,14,tabella A
 030014,Buttrio,UD,79,2262,E,15 ottobre,15 aprile,14,tabella A
 030015,Camino al Tagliamento,UD,34,2365,E,15 ottobre,15 aprile,14,tabella A
 030016,Campoformido,UD,79,2262,E,15 ottobre,15 aprile,14,tabella A
@@ -3683,7 +3683,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 030087,Ragogna,UD,235,2509,E,15 ottobre,15 aprile,14,tabella A
 030088,Ravascletto,UD,950,3812,F,nessuna limitazione,nessuna limitazione,24,tabella A
 030089,Raveo,UD,518,3399,F,nessuna limitazione,nessuna limitazione,24,tabella A
-030090,Reana del Rojale,UD,,,,,,,
+030090,Reana del Rojale,UD,166,2398,E,15 ottobre,15 aprile,14,tabella A
 030091,Remanzacco,UD,110,2587,E,15 ottobre,15 aprile,14,tabella A
 030092,Resia,UD,492,3490,F,nessuna limitazione,nessuna limitazione,24,tabella A
 030093,Resiutta,UD,316,3014,F,nessuna limitazione,nessuna limitazione,24,tabella A
@@ -3814,11 +3814,11 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 093053,Valvasone Arzene,PN,60,2502,E,15 ottobre,15 aprile,14,comune soppresso Arzene
 008001,Airole,IM,149,1706,D,1 novembre,15 aprile,12,tabella A
 008002,Apricale,IM,273,2015,D,1 novembre,15 aprile,12,tabella A
-008003,Aquila d'Arroscia,IM,,,,,,,
+008003,Aquila d'Arroscia,IM,495,2329,E,15 ottobre,15 aprile,14,tabella A (Aquila di Arroscia)
 008004,Armo,IM,578,2536,E,15 ottobre,15 aprile,14,tabella A
 008005,Aurigo,IM,431,2170,E,15 ottobre,15 aprile,14,tabella A
 008006,Badalucco,IM,179,1543,D,1 novembre,15 aprile,12,tabella A
-008007,Bajardo,IM,,,,,,,
+008007,Bajardo,IM,900,3338,F,nessuna limitazione,nessuna limitazione,24,tabella A
 008008,Bordighera,IM,5,1057,C,15 novembre,31 marzo,10,tabella A
 008009,Borghetto d'Arroscia,IM,155,2153,E,15 ottobre,15 aprile,14,tabella A
 008010,Borgomaro,IM,249,1717,D,1 novembre,15 aprile,12,tabella A
@@ -3833,7 +3833,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 008020,Chiusavecchia,IM,140,1514,D,1 novembre,15 aprile,12,tabella A
 008021,Cipressa,IM,240,1694,D,1 novembre,15 aprile,12,tabella A
 008022,Civezza,IM,225,1657,D,1 novembre,15 aprile,12,tabella A
-008023,Cosio d'Arroscia,IM,,,,,,,
+008023,Cosio d'Arroscia,IM,721,3093,F,nessuna limitazione,nessuna limitazione,24,tabella A (Cosio di Arroscia)
 008024,Costarainera,IM,220,1645,D,1 novembre,15 aprile,12,tabella A
 008025,Diano Arentino,IM,331,1979,D,1 novembre,15 aprile,12,tabella A
 008026,Diano Castello,IM,135,1501,D,1 novembre,15 aprile,12,tabella A
@@ -3880,7 +3880,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 008068,Montalto Carpasio,IM,720,2958,E,15 ottobre,15 aprile,14,comune soppresso Carpasio
 009001,Alassio,SV,6,1206,C,15 novembre,31 marzo,10,tabella A
 009002,Albenga,SV,5,1203,C,15 novembre,31 marzo,10,tabella A
-009003,Albissola Marina,SV,,,,,,,
+009003,Albissola Marina,SV,8,1490,D,1 novembre,15 aprile,12,tabella A (Albisola Marina)
 009004,Albisola Superiore,SV,10,1490,D,1 novembre,15 aprile,12,tabella A
 009005,Altare,SV,398,2264,E,15 ottobre,15 aprile,14,tabella A
 009006,Andora,SV,10,1195,C,15 novembre,31 marzo,10,tabella A
@@ -4251,7 +4251,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 037027,Gaggio Montano,BO,682,2983,E,15 ottobre,15 aprile,14,tabella A
 037028,Galliera,BO,14,2332,E,15 ottobre,15 aprile,14,tabella A
 037030,Granarolo dell'Emilia,BO,28,2162,E,15 ottobre,15 aprile,14,tabella A
-037031,Grizzana Morandi,BO,,,,,,,
+037031,Grizzana Morandi,BO,547,2730,E,15 ottobre,15 aprile,14,tabella A (Grizzona Morandi)
 037032,Imola,BO,47,2292,E,15 ottobre,15 aprile,14,tabella A
 037033,Lizzano in Belvedere,BO,640,3066,F,nessuna limitazione,nessuna limitazione,24,tabella A
 037034,Loiano,BO,714,3171,F,nessuna limitazione,nessuna limitazione,24,tabella A
@@ -4768,10 +4768,10 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 041030,Montecalvo in Foglia,PU,345,2351,E,15 ottobre,15 aprile,14,tabella A
 041031,Monte Cerignone,PU,528,2499,E,15 ottobre,15 aprile,14,tabella A
 041034,Montefelcino,PU,260,2282,E,15 ottobre,15 aprile,14,tabella A
-041035,Monte Grimano Terme,PU,,,,,,,
+041035,Monte Grimano Terme,PU,536,2422,E,15 ottobre,15 aprile,14,tabella A (Montegrimano)
 041036,Montelabbate,PU,65,2144,E,15 ottobre,15 aprile,14,tabella A
 041038,Monte Porzio,PU,105,2157,E,15 ottobre,15 aprile,14,tabella A
-041041,Peglio,PU,,,,,,,
+041041,Peglio,PU,534,2504,E,15 ottobre,15 aprile,14,tabella A (Peglio)
 041043,Pergola,PU,265,2264,E,15 ottobre,15 aprile,14,tabella A
 041044,Pesaro,PU,11,2083,D,1 novembre,15 aprile,12,tabella A
 041045,Petriano,PU,327,2336,E,15 ottobre,15 aprile,14,tabella A
@@ -5083,7 +5083,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 057055,Poggio Nativo,RI,415,2120,E,15 ottobre,15 aprile,14,tabella A
 057056,Poggio San Lorenzo,RI,494,2183,E,15 ottobre,15 aprile,14,tabella A
 057057,Posta,RI,721,2734,E,15 ottobre,15 aprile,14,tabella A
-057058,Pozzaglia Sabina,RI,,,,,,,
+057058,Pozzaglia Sabina,RI,878,2963,E,15 ottobre,15 aprile,14,tabella A (Pozzaglia Sabino)
 057059,Rieti,RI,405,2324,E,15 ottobre,15 aprile,14,tabella A
 057060,Rivodutri,RI,560,2384,E,15 ottobre,15 aprile,14,tabella A
 057061,Roccantica,RI,457,2196,E,15 ottobre,15 aprile,14,tabella A
@@ -6460,7 +6460,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 073021,Palagiano,TA,39,1162,C,15 novembre,31 marzo,10,tabella A
 073022,Pulsano,TA,37,1138,C,15 novembre,31 marzo,10,tabella A
 073023,Roccaforzata,TA,145,1303,C,15 novembre,31 marzo,10,tabella A
-073024,San Giorgio Ionico,TA,,,,,,,
+073024,San Giorgio Ionico,TA,75,1258,C,15 novembre,31 marzo,10,tabella A
 073025,San Marzano di San Giuseppe,TA,134,1247,C,15 novembre,31 marzo,10,tabella A
 073026,Sava,TA,107,1164,C,15 novembre,31 marzo,10,tabella A
 073027,Taranto,TA,15,1071,C,15 novembre,31 marzo,10,tabella A
@@ -6750,7 +6750,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 078025,Cariati,CS,50,913,C,15 novembre,31 marzo,10,tabella A
 078026,Carolei,CS,624,2046,D,1 novembre,15 aprile,12,tabella A
 078027,Carpanzano,CS,600,2002,D,1 novembre,15 aprile,12,tabella A
-078029,Cassano all'Ionio,CS,,,,,,,
+078029,Cassano all'Ionio,CS,250,1309,C,15 novembre,31 marzo,10,tabella A (Cassano allo Ionio)
 078030,Castiglione Cosentino,CS,400,1588,D,1 novembre,15 aprile,12,tabella A
 078031,Castrolibero,CS,559,1917,D,1 novembre,15 aprile,12,tabella A
 078032,Castroregio,CS,819,2436,E,15 ottobre,15 aprile,14,tabella A
@@ -6918,7 +6918,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 079080,Montauro,CZ,393,1485,D,1 novembre,15 aprile,12,tabella A
 079081,Montepaone,CZ,367,1431,D,1 novembre,15 aprile,12,tabella A
 079083,Motta Santa Lucia,CZ,590,1988,D,1 novembre,15 aprile,12,tabella A
-079087,Nocera Terinese,CZ,,,,,,,
+079087,Nocera Terinese,CZ,240,1253,C,15 novembre,31 marzo,10,tabella A (Nocera Tirinese)
 079088,Olivadi,CZ,485,1678,D,1 novembre,15 aprile,12,tabella A
 079089,Palermiti,CZ,496,1702,D,1 novembre,15 aprile,12,tabella A
 079092,Pentone,CZ,648,2082,D,1 novembre,15 aprile,12,tabella A
@@ -7005,7 +7005,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 080050,Melito di Porto Salvo,RC,28,805,B,1 dicembre,31 marzo,8,tabella A
 080051,Molochio,RC,310,1235,C,15 novembre,31 marzo,10,tabella A
 080052,Monasterace,RC,138,943,C,15 novembre,31 marzo,10,tabella A
-080053,Montebello Jonico,RC,,,,,,,
+080053,Montebello Jonico,RC,425,1635,D,1 novembre,15 aprile,12,tabella A
 080054,Motta San Giovanni,RC,450,1535,D,1 novembre,15 aprile,12,tabella A
 080055,Oppido Mamertina,RC,321,1258,C,15 novembre,31 marzo,10,tabella A
 080056,Palizzi,RC,272,1205,C,15 novembre,31 marzo,10,tabella A
@@ -7176,7 +7176,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 082022,Castelbuono,PA,423,1321,C,15 novembre,31 marzo,10,tabella A
 082023,Casteldaccia,PA,79,879,B,1 dicembre,31 marzo,8,tabella A
 082024,Castellana Sicula,PA,765,1835,D,1 novembre,15 aprile,12,tabella A
-082025,Castronovo di Sicilia,PA,,,,,,,
+082025,Castronovo di Sicilia,PA,660,1627,D,1 novembre,15 aprile,12,tabella A (Castronuovo di Sicilia)
 082026,Cefalà Diana,PA,563,1546,D,1 novembre,15 aprile,12,tabella A
 082027,Cefalù,PA,16,702,B,1 dicembre,31 marzo,8,tabella A
 082028,Cerda,PA,274,1050,C,15 novembre,31 marzo,10,tabella A
@@ -7561,7 +7561,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 090041,Monti,SS,300,1486,D,1 novembre,15 aprile,12,tabella A
 090042,Mores,SS,366,1611,D,1 novembre,15 aprile,12,tabella A
 090043,Muros,SS,308,1496,D,1 novembre,15 aprile,12,tabella A
-090044,Nughedu San Nicolò,SS,,,,,,,
+090044,Nughedu San Nicolò,SS,577,2012,D,1 novembre,15 aprile,12,tabella A (Nughedu di San Nicolò)
 090045,Nule,SS,650,2151,E,15 ottobre,15 aprile,14,tabella A
 090046,Nulvi,SS,478,1824,D,1 novembre,15 aprile,12,tabella A
 090047,Olbia,SS,15,1142,C,15 novembre,31 marzo,10,tabella A
