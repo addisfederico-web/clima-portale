@@ -308,7 +308,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 001313,Viù,TO,774,3515,F,nessuna limitazione,nessuna limitazione,24,tabella A
 001314,Volpiano,TO,219,2682,E,15 ottobre,15 aprile,14,tabella A
 001315,Volvera,TO,251,2772,E,15 ottobre,15 aprile,14,tabella A
-001316,Mappano,TO,,,,,,,
+001316,Mappano,TO,277,2770,E,15 ottobre,15 aprile,14,comune di origine Caselle Torinese
 001317,Val di Chy,TO,610,3146,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Alice Superiore
 001318,Valchiusa,TO,680,3258,F,nessuna limitazione,nessuna limitazione,24,comune soppresso Meugliano
 002002,Alagna Valsesia,VC,1191,3877,F,nessuna limitazione,nessuna limitazione,24,tabella A
@@ -1744,7 +1744,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 015247,Zibido San Giacomo,MI,103,2514,E,15 ottobre,15 aprile,14,tabella A
 015248,Villa Cortese,MI,190,2617,E,15 ottobre,15 aprile,14,tabella A
 015249,Vanzaghello,MI,194,2673,E,15 ottobre,15 aprile,14,tabella A
-015250,Baranzate,MI,,,,,,,
+015250,Baranzate,MI,156,2404,E,15 ottobre,15 aprile,14,comune di origine Bollate
 015251,Vermezzo con Zelo,MI,119,2586,E,15 ottobre,15 aprile,14,comune soppresso Vermezzo
 016001,Adrara San Martino,BG,355,2574,E,15 ottobre,15 aprile,14,tabella A
 016002,Adrara San Rocco,BG,431,2682,E,15 ottobre,15 aprile,14,tabella A
@@ -3445,7 +3445,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 027041,Torre di Mosto,VE,2,2649,E,15 ottobre,15 aprile,14,tabella A
 027042,Venezia,VE,1,2345,E,15 ottobre,15 aprile,14,tabella A
 027043,Vigonovo,VE,8,2467,E,15 ottobre,15 aprile,14,tabella A
-027044,Cavallino-Treporti,VE,,,,,,,
+027044,Cavallino-Treporti,VE,1,2345,E,15 ottobre,15 aprile,14,comune di origine Venezia
 028001,Abano Terme,PD,14,2383,E,15 ottobre,15 aprile,14,tabella A
 028002,Agna,PD,3,2361,E,15 ottobre,15 aprile,14,tabella A
 028003,Albignasego,PD,13,2383,E,15 ottobre,15 aprile,14,tabella A
@@ -3596,7 +3596,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 029049,Villamarzana,RO,7,2466,E,15 ottobre,15 aprile,14,tabella A
 029050,Villanova del Ghebbo,RO,11,2410,E,15 ottobre,15 aprile,14,tabella A
 029051,Villanova Marchesana,RO,3,2347,E,15 ottobre,15 aprile,14,tabella A
-029052,Porto Viro,RO,1,2276,E,15 ottobre,15 aprile,14,comune soppresso Donada
+029052,Porto Viro,RO,-1,2276,E,15 ottobre,15 aprile,14,comune soppresso Contarina
 030001,Aiello del Friuli,UD,18,2268,E,15 ottobre,15 aprile,14,tabella A
 030002,Amaro,UD,296,2714,E,15 ottobre,15 aprile,14,tabella A
 030003,Ampezzo,UD,560,3405,F,nessuna limitazione,nessuna limitazione,24,tabella A
@@ -4033,7 +4033,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 011017,Levanto,SP,3,1413,D,1 novembre,15 aprile,12,tabella A
 011018,Maissana,SP,575,2300,E,15 ottobre,15 aprile,14,tabella A
 011019,Monterosso al Mare,SP,12,1321,C,15 novembre,31 marzo,10,tabella A
-011020,Luni,SP,,,,,,,
+011020,Luni,SP,76,1524,D,1 novembre,15 aprile,12,comune di origine Ortonovo
 011021,Pignone,SP,189,1659,D,1 novembre,15 aprile,12,tabella A
 011022,Portovenere,SP,8,1454,D,1 novembre,15 aprile,12,tabella A
 011023,Riccò del Golfo di Spezia,SP,148,1618,D,1 novembre,15 aprile,12,tabella A
@@ -4287,7 +4287,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 038006,Comacchio,FE,0,2400,E,15 ottobre,15 aprile,14,tabella A
 038007,Copparo,FE,5,2322,E,15 ottobre,15 aprile,14,tabella A
 038008,Ferrara,FE,9,2326,E,15 ottobre,15 aprile,14,tabella A
-038010,Jolanda di Savoia,FE,,,,,,,
+038010,Jolanda di Savoia,FE,-1,2267,E,15 ottobre,15 aprile,14,tabella A
 038011,Lagosanto,FE,0,2268,E,15 ottobre,15 aprile,14,tabella A
 038012,Masi Torello,FE,3,2272,E,15 ottobre,15 aprile,14,tabella A
 038014,Mesola,FE,1,2269,E,15 ottobre,15 aprile,14,tabella A
@@ -5219,7 +5219,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 058118,Ciampino,RM,124,1582,D,1 novembre,15 aprile,12,tabella A
 058119,San Cesareo,RM,312,1908,D,1 novembre,15 aprile,12,tabella A
 058120,Fiumicino,RM,1,1240,C,15 novembre,31 marzo,10,tabella A
-058122,Fonte Nuova,RM,,,,,,,
+058122,Fonte Nuova,RM,150,1641,D,1 novembre,15 aprile,12,comune di origine Mentana
 059001,Aprilia,LT,80,1374,C,15 novembre,31 marzo,10,tabella A
 059002,Bassiano,LT,562,2108,E,15 ottobre,15 aprile,14,tabella A
 059003,Campodimele,LT,647,2265,E,15 ottobre,15 aprile,14,tabella A
@@ -7151,7 +7151,7 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 081022,Valderice,TP,240,1076,C,15 novembre,31 marzo,10,tabella A
 081023,Vita,TP,480,1389,C,15 novembre,31 marzo,10,tabella A
 081024,Petrosino,TP,13,936,C,15 novembre,31 marzo,10,tabella A
-081025,Misiliscemi,TP,,,,,,,
+081025,Misiliscemi,TP,3,810,B,1 dicembre,31 marzo,8,comune di origine Trapani
 082001,Alia,PA,726,1744,D,1 novembre,15 aprile,12,tabella A
 082002,Alimena,PA,740,1816,D,1 novembre,15 aprile,12,tabella A
 082003,Aliminusa,PA,450,1326,C,15 novembre,31 marzo,10,tabella A
@@ -7607,9 +7607,9 @@ codice_istat,comune,sigla_provincia,altitudine_casa_comunale,gradi_giorno,zona_c
 090087,Santa Maria Coghinas,SS,21,866,B,1 dicembre,31 marzo,8,tabella A
 090088,Erula,SS,457,1507,D,1 novembre,15 aprile,12,tabella A
 090089,Stintino,SS,9,937,C,15 novembre,31 marzo,10,tabella A
-090090,Padru,SS,,,,,,,
+090090,Padru,SS,700,2276,E,15 ottobre,15 aprile,14,comune di origine Buddusò
 090091,Budoni,SS,16,767,B,1 dicembre,31 marzo,8,tabella A
-090092,San Teodoro,SS,,,,,,,
+090092,San Teodoro,SS,15,765,B,1 dicembre,31 marzo,8,comune di origine San Teodoro
 091001,Aritzo,NU,796,2225,E,15 ottobre,15 aprile,14,tabella A
 091002,Arzana,NU,672,1683,D,1 novembre,15 aprile,12,tabella A
 091003,Atzara,NU,540,1631,D,1 novembre,15 aprile,12,tabella A
