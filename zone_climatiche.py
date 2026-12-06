@@ -73,10 +73,10 @@ def soppressi() -> dict[str, list[tuple[str, str]]]:
     rd = csv.reader(io.StringIO(t), delimiter=";")
     h = [c.lower() for c in next(rd)]
     try:
-        i_nome = next(i for i, c in enumerate(h) if "denominazione" in c and "aggregaz" not in c and "subentr" not in c)
-        i_sigla = next(i for i, c in enumerate(h) if "sigla" in c)
-        i_dest = next(i for i, c in enumerate(h) if "codice" in c and ("aggrega" in c or "subentr" in c or "confluito" in c))
-    except StopIteration:
+        i_nome = h.index("denominazione comune")
+        i_sigla = h.index("sigla automobilistica")
+        i_dest = h.index("codice del comune associato alla variazione")
+    except ValueError:
         print(f"intestazione soppressi inattesa: {h}")
         return out
     for x in rd:
@@ -106,6 +106,11 @@ def main() -> int:
                 if r:
                     fonte = f"comune soppresso {vecchio}"
                     break
+        if r is None:  # comune rinominato dopo il 2009 (es. "Venaria" -> "Venaria Reale"): prefisso nella stessa provincia
+            cand = [x for x in tabella if x["sigla"] == c["sigla"] and len(norm(x["comune"])) >= 5 and
+                    (k.startswith(norm(x["comune"])) or norm(x["comune"]).startswith(k))]
+            if len(cand) == 1:
+                r, fonte = cand[0], f"tabella A ({cand[0]['comune']})"
         if r is None:
             mancanti.append(c["comune"])
             righe.append([c["codice_istat"], c["comune"], c["sigla"], "", "", "", "", "", "", ""])
