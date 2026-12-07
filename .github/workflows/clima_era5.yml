@@ -1,0 +1,62 @@
+name: Aggiorna clima medio (ERA5)
+
+# Una volta l'anno, il 20 febbraio (i dati ERA5 dell'anno appena concluso sono già definitivi):
+# ricalcola le medie degli ultimi 30 anni completi
+on:
+  schedule:
+    - cron: "23 4 20 2 *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: clima_era5
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    # le richieste al Climate Data Store possono restare in coda a lungo
+    timeout-minutes: 300
+    steps:
+      - name: Controlla la chiave del Climate Data Store
+        env:
+          CDS_API_KEY: ${{ secrets.CDS_API_KEY }}
+        run: |
+          if [ -z "$CDS_API_KEY" ]; then
+            echo "::error::Manca il secret CDS_API_KEY (Settings > Secrets and variables > Actions)"
+            exit 1
+          fi
+
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+
+      - name: Installa dipendenze Python
+        run: pip install requests numpy scipy eccodes cdsapi
+
+      - name: Scarica ed elabora
+        env:
+          CDS_API_KEY: ${{ secrets.CDS_API_KEY }}
+        run: python clima_era5.py
+
+      - name: Salva i dati
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dati/clima_*.csv dati/clima_stato.json
+          if git diff --cached --quiet; then
+            echo "Nessun dato nuovo"
+            exit 0
+          fi
+          git commit -m "Clima medio ERA5 $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push && exit 0
+            sleep 10
+          done
+          exit 1

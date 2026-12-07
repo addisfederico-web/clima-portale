@@ -1,6 +1,6 @@
 # clima-portale
 
-Zone climatiche e gradi giorno di tutti i comuni italiani, collegati ai codici Istat attuali.
+Zone climatiche, gradi giorno e clima medio (temperature, piogge, neve, ore di sole, radiazione solare, nuvolosità) di tutti i comuni italiani, collegati ai codici Istat attuali.
 
 Per chi compra o affitta: i gradi giorno misurano quanto freddo fa durante l'anno, e quindi quanto si spende per scaldare casa. La zona climatica (A-F) stabilisce anche il periodo e le ore in cui si può accendere il riscaldamento.
 
@@ -22,8 +22,27 @@ La colonna `fonte` vale `tabella A` per i comuni presenti nella tabella. I comun
 | E | 2.101 - 3.000 | 15 ottobre - 15 aprile | 14 |
 | F | oltre 3.000 | nessuna limitazione | - |
 
+## Clima medio (ERA5)
+
+| File | Contenuto |
+|---|---|
+| `dati/clima_mensile.csv` | Per ogni comune e mese, media degli ultimi 30 anni completi: temperatura media, precipitazioni (mm), neve (cm), ore di sole al giorno e nel mese, radiazione solare globale (kWh/m² al giorno), quota di radiazione diretta (%), nuvolosità (%) |
+| `dati/clima_annuale.csv` | Per ogni comune, le stesse grandezze su base annua, più il mese più freddo, il più caldo, il più piovoso e il più soleggiato |
+| `dati/clima_storico_annuale.csv` | Per ogni comune, i valori anno per anno del periodo, per i grafici dell'andamento |
+| `dati/clima_stato.json` | Periodo, fonti e data di elaborazione |
+
+Come si calcola (`clima_era5.py`):
+- ore di sole, radiazione e nuvolosità vengono da **ERA5** (griglia di circa 28 km); temperatura, piogge e neve da **ERA5-Land** (circa 9 km), entrambe del Copernicus Climate Change Service;
+- per ogni comune si usa il punto del centro abitato (da `meteo-portale`): il punto di griglia è il più vicino sulla terraferma;
+- la temperatura è corretta per la differenza tra la quota della griglia e quella della casa comunale (6,5 °C ogni 1.000 m);
+- la neve è stimata come 1 cm per ogni mm d'acqua.
+
+Le ore di sole e la quota di radiazione diretta sono i dati da usare, insieme all'orientamento delle facciate e alle ombre degli edifici, per stimare quanto sole riceve un immobile.
+
+Il workflow `clima_era5.yml` gira una volta l'anno (20 febbraio) e scarica i dati dal Climate Data Store. Richiede il secret `CDS_API_KEY`: il Personal Access Token del proprio profilo su cds.climate.copernicus.eu, con la licenza dei dataset ERA5 accettata.
+
 ## Aggiornamento
 
 La tabella cambia di rado (solo con decreti che la modificano). Il workflow `zone_climatiche.yml` la ricollega ogni mese all'elenco aggiornato dei comuni Istat, così fusioni e nuovi codici restano allineati.
 
-Fonte: D.P.R. 26 agosto 1993, n. 412, Tabella A e successive modifiche.
+Fonti: D.P.R. 26 agosto 1993, n. 412, Tabella A e successive modifiche; Copernicus Climate Change Service (C3S), ERA5 ed ERA5-Land. Contiene informazioni modificate del Copernicus Climate Change Service.
