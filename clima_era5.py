@@ -62,9 +62,15 @@ def scarica(dataset, variabili, anni, destinazione):
         print(f"Già scaricato: {destinazione}")
         return True
     import cdsapi
-    chiave = os.environ.get("CDS_API_KEY")
+    chiave = (os.environ.get("CDS_API_KEY") or "").strip().strip('"').strip("'")
+    if chiave.lower().startswith("key:"):
+        chiave = chiave[4:].strip()
+    if ":" in chiave:  # vecchio formato "UID:chiave" del Climate Data Store
+        chiave = chiave.split(":", 1)[1].strip()
     if not chiave:
         sys.exit("Manca la chiave del Climate Data Store (CDS_API_KEY)")
+    print(f"Chiave: {len(chiave)} caratteri, formato "
+          + ("token (uuid)" if len(chiave) == 36 and chiave.count("-") == 4 else "non riconosciuto"))
     c = cdsapi.Client(url=CDS_URL, key=chiave, quiet=False, progress=False)
     richiesta = {
         "product_type": ["monthly_averaged_reanalysis"],
