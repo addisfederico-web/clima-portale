@@ -38,7 +38,7 @@ jobs:
           python-version: "3.11"
 
       - name: Installa dipendenze Python
-        run: pip install requests numpy scipy eccodes cdsapi
+        run: pip install requests numpy scipy eccodes ecmwf-datastores-client
 
       - name: Scarica ed elabora
         env:

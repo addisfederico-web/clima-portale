@@ -64,11 +64,16 @@ def periodo():
     return list(range(ultimo - ANNI + 1, ultimo + 1))
 
 
-def scarica(dataset, variabili, anni, destinazione):
-    if os.path.exists(destinazione) and os.path.getsize(destinazione) > 0:
-        print(f"Già scaricato: {destinazione}")
-        return True
-    import cdsapi
+_client = None
+
+
+def client():
+    """Client del Climate Data Store. Al primo uso elimina le richieste ancora in coda lasciate da esecuzioni
+    interrotte: il CDS esegue poche richieste per utente alla volta e quelle orfane bloccano le nuove."""
+    global _client
+    if _client is not None:
+        return _client
+    from ecmwf.datastores import Client
     chiave = (os.environ.get("CDS_API_KEY") or "").strip().strip('"').strip("'")
     if chiave.lower().startswith("key:"):
         chiave = chiave[4:].strip()
@@ -76,26 +81,58 @@ def scarica(dataset, variabili, anni, destinazione):
         chiave = chiave.split(":", 1)[1].strip()
     if not chiave:
         sys.exit("Manca la chiave del Climate Data Store (CDS_API_KEY)")
-    print(f"Chiave: {len(chiave)} caratteri, formato "
-          + ("token (uuid)" if len(chiave) == 36 and chiave.count("-") == 4 else "non riconosciuto"))
-    c = cdsapi.Client(url=CDS_URL, key=chiave, quiet=False, progress=False)
+    _client = Client(url=CDS_URL, key=chiave)
+    for job in _client.get_jobs(status=["accepted", "running"], limit=100).json.get("jobs", []):
+        print(f"Richiesta in coda da un'esecuzione precedente: {job.get('jobID')} {job.get('processID')} "
+              f"{job.get('status')} dal {job.get('created')}: la elimino")
+        try:
+            _client.delete(job["jobID"])
+        except Exception as e:  # noqa: BLE001
+            print(f"  non eliminata: {e}")
+    return _client
+
+
+def gia_pronta(c, dataset, richiesta):
+    """Richiesta identica già completata (es. in un'esecuzione interrotta durante il download): la riusa."""
+    for job in c.get_jobs(status="successful", limit=100).json.get("jobs", []):
+        if job.get("processID") != dataset:
+            continue
+        remoto = c.get_remote(job["jobID"])
+        if remoto.request == richiesta:
+            return remoto
+    return None
+
+
+def scarica(dataset, variabili, anni, destinazione):
+    if os.path.exists(destinazione) and os.path.getsize(destinazione) > 0:
+        print(f"Già scaricato: {destinazione}")
+        return True
+    c = client()
     richiesta = {
         "product_type": ["monthly_averaged_reanalysis"],
         "variable": variabili,
-        "year": [str(a) for a in anni],
         "month": [f"{m:02d}" for m in range(1, 13)],
         "time": ["00:00"],
         "data_format": "grib",
         "download_format": "unarchived",
         "area": AREA,
     }
-    # richieste di 10 anni alla volta: le richieste piccole passano prima nella coda di Copernicus
+    # richieste di 10 anni alla volta, inviate tutte insieme: le richieste piccole passano prima in coda
+    remoti = []
+    for i in range(0, len(anni), 10):
+        gruppo = anni[i:i + 10]
+        r = {**richiesta, "year": [str(a) for a in gruppo]}
+        remoto = gia_pronta(c, dataset, r)
+        if remoto is None:
+            remoto = c.submit(dataset, r)
+            print(f"Richiesta {dataset} anni {gruppo[0]}-{gruppo[-1]}: {remoto.request_id}", flush=True)
+        else:
+            print(f"Richiesta {dataset} anni {gruppo[0]}-{gruppo[-1]} già pronta: {remoto.request_id}", flush=True)
+        remoti.append((gruppo, remoto))
     with open(destinazione + ".tmp", "wb") as uscita:
-        for i in range(0, len(anni), 10):
-            gruppo = anni[i:i + 10]
-            print(f"Richiesta {dataset}: {variabili}, anni {gruppo[0]}-{gruppo[-1]}", flush=True)
+        for gruppo, remoto in remoti:
             parte = f"{destinazione}.{gruppo[0]}"
-            c.retrieve(dataset, {**richiesta, "year": [str(a) for a in gruppo]}, parte)
+            remoto.download(parte)  # attende che la richiesta sia completata
             with open(parte, "rb") as f:
                 uscita.write(f.read())  # i file GRIB si possono concatenare
             os.remove(parte)
