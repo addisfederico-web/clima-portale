@@ -19,6 +19,7 @@ I punti dei comuni (centro abitato e quota della casa comunale) vengono da meteo
 """
 
 import calendar
+import math
 import csv
 import io
 import json
@@ -45,9 +46,13 @@ SCARICATI = os.environ.get("CARTELLA_GRIB", "grib")
 GRADIENTE = 0.0065
 G = 9.80665
 
+# Le medie mensili ERA5 non contengono la durata del soleggiamento: le ore di sole si stimano dal rapporto
+# tra radiazione diretta reale e radiazione diretta a cielo sereno, moltiplicato per le ore astronomiche
+# di sole del mese (vedi ore_astronomiche).
 ERA5 = ("reanalysis-era5-single-levels-monthly-means", [
-    "sunshine_duration", "total_cloud_cover", "surface_solar_radiation_downwards",
-    "total_sky_direct_solar_radiation_at_surface", "2m_temperature", "geopotential", "land_sea_mask",
+    "total_cloud_cover", "surface_solar_radiation_downwards", "total_sky_direct_solar_radiation_at_surface",
+    "clear_sky_direct_solar_radiation_at_surface", "2m_temperature", "total_precipitation", "snowfall",
+    "geopotential", "land_sea_mask",
 ])
 ERA5_LAND = ("reanalysis-era5-land-monthly-means", [
     "2m_temperature", "total_precipitation", "snowfall",
@@ -151,6 +156,15 @@ def punti_vicini(punti, lat, lon, valido, max_km, ripiego=None):
     return scelti
 
 
+def ore_astronomiche(lat, mese, soglia=3.0):
+    """Ore medie al giorno con il sole sopra `soglia` gradi, a metà mese, per array di latitudini."""
+    giorno = [15, 46, 74, 105, 135, 166, 196, 227, 258, 288, 319, 349][mese - 1]
+    decl = math.radians(23.44) * math.sin(2 * math.pi * (284 + giorno) / 365)
+    la = np.radians(lat)
+    cos_h = (math.sin(math.radians(soglia)) - np.sin(la) * math.sin(decl)) / (np.cos(la) * math.cos(decl))
+    return 2 * np.degrees(np.arccos(np.clip(cos_h, -1, 1))) / 15
+
+
 def primo(dati, nome):
     """Il campo di una variabile invariante (orografia, maschera terra-mare)."""
     if nome not in dati or not dati[nome]:
@@ -189,6 +203,12 @@ def main():
                       ripiego=np.ones(len(lat5), bool))
     campione = el["2t"][sorted(el["2t"])[0]]
     il = punti_vicini(punti, latl, lonl, ~np.isnan(campione), 15)
+    # piccole isole senza terraferma nella griglia ERA5-Land: piogge e neve da ERA5
+    dist_l = np.degrees(np.arccos(np.clip(np.sum(
+        xyz(latl[il], lonl[il]) * xyz(np.array([p["lat"] for p in punti]), np.array([p["lon"] for p in punti])),
+        axis=1), -1, 1))) * 111.2
+    da_era5 = dist_l > 15
+    print(f"  {int(da_era5.sum())} comuni con piogge e neve da ERA5 (nessun punto ERA5-Land entro 15 km)")
 
     z5, zl = primo(e5, "z"), primo(el, "z")
     corr5 = GRADIENTE * (z5[i5] / G - alt) if z5 is not None else np.zeros(len(punti))
@@ -206,14 +226,26 @@ def main():
         return {k: conv(v[indici], k) for k, v in dati.get(nome, {}).items() if k[0] in anni}
 
     giorni = lambda k: calendar.monthrange(*k)[1]
+    plat = np.array([p["lat"] for p in punti])
+    astro = {m: ore_astronomiche(plat, m) for m in range(1, 13)}
+
+    def con_ripiego(nome):
+        terra = serie(el, nome, il, lambda v, k: v)
+        mare = serie(e5, nome, i5, lambda v, k: v)
+        return {k: np.where(da_era5 | np.isnan(terra[k]), mare.get(k, np.nan), terra[k]) for k in terra}
+
+    tp, sf = con_ripiego("tp"), con_ripiego("sf")
+    fdir = serie(e5, "fdir", i5, lambda v, k: v)
+    cdir = serie(e5, "cdir", i5, lambda v, k: v)
     s = {
         # le medie mensili delle variabili cumulate sono valori medi giornalieri
-        "sole_giorno": serie(e5, "sund", i5, lambda v, k: v / 3600),
+        "sole_giorno": {k: np.clip(fdir[k] / np.where(cdir[k] > 0, cdir[k], np.nan), 0, 1) * astro[k[1]]
+                        for k in fdir if k in cdir},
         "nuvole": serie(e5, "tcc", i5, lambda v, k: v * 100),
         "radiazione": serie(e5, "ssrd", i5, lambda v, k: v / 3.6e6),
-        "diretta": serie(e5, "fdir", i5, lambda v, k: v / 3.6e6),
-        "precipitazione": serie(el, "tp", il, lambda v, k: v * 1000 * giorni(k)),
-        "neve": serie(el, "sf", il, lambda v, k: v * 1000 * giorni(k)),  # mm d'acqua ≈ cm di neve
+        "diretta": {k: v / 3.6e6 for k, v in fdir.items()},
+        "precipitazione": {k: v * 1000 * giorni(k) for k, v in tp.items()},
+        "neve": {k: v * 1000 * giorni(k) for k, v in sf.items()},  # mm d'acqua ≈ cm di neve
     }
     if corrl is not None:
         s["temperatura"] = serie(el, "2t", il, lambda v, k: v - 273.15 + corrl)

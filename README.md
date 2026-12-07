@@ -35,7 +35,9 @@ Come si calcola (`clima_era5.py`):
 - ore di sole, radiazione, nuvolosità e temperatura vengono da **ERA5** (griglia di circa 28 km); piogge e neve da **ERA5-Land** (circa 9 km), entrambe del Copernicus Climate Change Service;
 - per ogni comune si usa il punto del centro abitato (da `meteo-portale`): il punto di griglia è il più vicino sulla terraferma;
 - la temperatura è corretta per la differenza tra la quota della griglia e quella della casa comunale (6,5 °C ogni 1.000 m);
-- la neve è stimata come 1 cm per ogni mm d'acqua.
+- la neve è stimata come 1 cm per ogni mm d'acqua;
+- le ore di sole sono stimate: le medie mensili ERA5 non contengono la durata del soleggiamento, quindi si moltiplicano le ore astronomiche di sole del mese (sole sopra i 3°, alla latitudine del comune) per il rapporto tra la radiazione solare diretta reale e quella a cielo sereno;
+- nelle piccole isole senza punti di terraferma nella griglia ERA5-Land (es. Capri, Ischia, Giglio) piogge e neve vengono da ERA5.
 
 Le ore di sole e la quota di radiazione diretta sono i dati da usare, insieme all'orientamento delle facciate e alle ombre degli edifici, per stimare quanto sole riceve un immobile.
 
