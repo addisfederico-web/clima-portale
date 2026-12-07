@@ -89,8 +89,16 @@ def scarica(dataset, variabili, anni, destinazione):
         "download_format": "unarchived",
         "area": AREA,
     }
-    print(f"Richiesta {dataset}: {variabili}, anni {anni[0]}-{anni[-1]}")
-    c.retrieve(dataset, richiesta, destinazione + ".tmp")
+    # richieste di 10 anni alla volta: le richieste piccole passano prima nella coda di Copernicus
+    with open(destinazione + ".tmp", "wb") as uscita:
+        for i in range(0, len(anni), 10):
+            gruppo = anni[i:i + 10]
+            print(f"Richiesta {dataset}: {variabili}, anni {gruppo[0]}-{gruppo[-1]}", flush=True)
+            parte = f"{destinazione}.{gruppo[0]}"
+            c.retrieve(dataset, {**richiesta, "year": [str(a) for a in gruppo]}, parte)
+            with open(parte, "rb") as f:
+                uscita.write(f.read())  # i file GRIB si possono concatenare
+            os.remove(parte)
     os.replace(destinazione + ".tmp", destinazione)
     print(f"  scaricato {os.path.getsize(destinazione) / 1e6:.1f} MB")
     return True
