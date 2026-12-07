@@ -24,7 +24,7 @@ import io
 import json
 import os
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import datetime, timezone
 
 import numpy as np
@@ -95,6 +95,7 @@ def leggi_grib(percorso):
     """{shortName: {(anno, mese): valori}}, più lat/lon della griglia."""
     dati = defaultdict(dict)
     lat = lon = None
+    tipi = Counter()
     with open(percorso, "rb") as f:
         while True:
             gid = eccodes.codes_grib_new_from_file(f)
@@ -102,6 +103,8 @@ def leggi_grib(percorso):
                 break
             try:
                 nome = eccodes.codes_get(gid, "shortName")
+                tipi[(eccodes.codes_get(gid, "edition"), eccodes.codes_get(gid, "paramId"), nome,
+                      eccodes.codes_get(gid, "name"), eccodes.codes_get(gid, "units"))] += 1
                 data = str(eccodes.codes_get(gid, "dataDate"))
                 valori = eccodes.codes_get_values(gid).astype(np.float64)
                 if eccodes.codes_get(gid, "bitmapPresent"):
@@ -113,6 +116,8 @@ def leggi_grib(percorso):
                 dati[nome][(int(data[:4]), int(data[4:6]))] = valori
             finally:
                 eccodes.codes_release(gid)
+    for (ed, pid, sn, nm, un), n in sorted(tipi.items()):
+        print(f"  GRIB{ed} paramId {pid} {sn} '{nm}' [{un}]: {n} messaggi")
     print(f"{os.path.basename(percorso)}: {len(lat)} punti, variabili "
           + ", ".join(f"{k} ({len(v)} mesi)" for k, v in dati.items()))
     return dati, lat, lon
@@ -123,16 +128,27 @@ def xyz(lat, lon):
     return np.column_stack([np.cos(la) * np.cos(lo), np.cos(la) * np.sin(lo), np.sin(la)])
 
 
-def punti_vicini(punti, lat, lon, valido, max_km):
-    """Per ogni comune il punto di griglia valido (terraferma / dato presente) più vicino."""
+def punti_vicini(punti, lat, lon, valido, max_km, ripiego=None):
+    """Per ogni comune il punto di griglia valido (terraferma / dato presente) più vicino.
+    Se non ce n'è uno entro max_km (piccole isole) e ripiego è dato, usa il punto più vicino tra quelli
+    di ripiego (es. anche in mare)."""
     idx_validi = np.where(valido)[0]
     albero = cKDTree(xyz(lat[idx_validi], lon[idx_validi]))
-    d, i = albero.query(xyz(np.array([p["lat"] for p in punti]), np.array([p["lon"] for p in punti])))
+    q = xyz(np.array([p["lat"] for p in punti]), np.array([p["lon"] for p in punti]))
+    d, i = albero.query(q)
     km = d * 6371.0
-    lontani = int((km > max_km).sum())
+    scelti = idx_validi[i]
+    if ripiego is not None:
+        idx_r = np.where(ripiego)[0]
+        d2, i2 = cKDTree(xyz(lat[idx_r], lon[idx_r])).query(q)
+        lontani = km > max_km
+        scelti = np.where(lontani, idx_r[i2], scelti)
+        km = np.where(lontani, d2 * 6371.0, km)
+    lontani = int((km > max_km).sum()) if not isinstance(km, float) else 0
     print(f"  distanza dal punto di griglia: media {km.mean():.1f} km, massima {km.max():.1f} km"
-          + (f", {lontani} comuni oltre {max_km} km" if lontani else ""))
-    return idx_validi[i]
+          + (f", {lontani} comuni oltre {max_km} km: " if lontani else "")
+          + ", ".join(punti[k]["comune"] for k in np.where(km > max_km)[0][:15]))
+    return scelti
 
 
 def primo(dati, nome):
@@ -169,7 +185,8 @@ def main():
     el, latl, lonl = leggi_grib(f_land)
 
     lsm = primo(e5, "lsm")
-    i5 = punti_vicini(punti, lat5, lon5, lsm >= 0.5 if lsm is not None else np.ones(len(lat5), bool), 30)
+    i5 = punti_vicini(punti, lat5, lon5, lsm >= 0.5 if lsm is not None else np.ones(len(lat5), bool), 30,
+                      ripiego=np.ones(len(lat5), bool))
     campione = el["2t"][sorted(el["2t"])[0]]
     il = punti_vicini(punti, latl, lonl, ~np.isnan(campione), 15)
 
