@@ -32,7 +32,7 @@ La colonna `fonte` vale `tabella A` per i comuni presenti nella tabella. I comun
 | `dati/clima_stato.json` | Periodo, fonti e data di elaborazione |
 
 Come si calcola (`clima_era5.py`):
-- ore di sole, radiazione e nuvolosità vengono da **ERA5** (griglia di circa 28 km); temperatura, piogge e neve da **ERA5-Land** (circa 9 km), entrambe del Copernicus Climate Change Service;
+- ore di sole, radiazione, nuvolosità e temperatura vengono da **ERA5** (griglia di circa 28 km); piogge e neve da **ERA5-Land** (circa 9 km), entrambe del Copernicus Climate Change Service;
 - per ogni comune si usa il punto del centro abitato (da `meteo-portale`): il punto di griglia è il più vicino sulla terraferma;
 - la temperatura è corretta per la differenza tra la quota della griglia e quella della casa comunale (6,5 °C ogni 1.000 m);
 - la neve è stimata come 1 cm per ogni mm d'acqua.

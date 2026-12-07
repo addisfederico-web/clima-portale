@@ -1,10 +1,12 @@
 """Clima medio di ogni comune italiano dalle rianalisi Copernicus ERA5 ed ERA5-Land.
 
 Per gli ultimi 30 anni completi (es. 1996-2025) calcola per ogni comune e per ogni mese:
-  - ore di sole, radiazione solare globale e quota di radiazione diretta, nuvolosità   (ERA5, ~28 km)
-  - temperatura media, precipitazioni, neve                                           (ERA5-Land, ~9 km)
-La temperatura è corretta per la differenza di quota tra la griglia e il comune (6,5 °C ogni 1.000 m).
-Se ERA5-Land non fornisce la sua orografia, la temperatura viene presa da ERA5 con la sua orografia.
+  - ore di sole, radiazione solare globale e quota di radiazione diretta, nuvolosità,
+    temperatura media                                                                 (ERA5, ~28 km)
+  - precipitazioni, neve                                                              (ERA5-Land, ~9 km)
+La temperatura viene da ERA5, che fornisce la quota della sua griglia, ed è corretta per la differenza
+di quota tra la griglia e il comune (6,5 °C ogni 1.000 m). ERA5-Land mensile non fornisce l'orografia,
+quindi da ERA5-Land si prendono solo piogge e neve.
 
 Scrive:
   dati/clima_mensile.csv          medie mensili del periodo per comune (12 righe per comune)
@@ -48,7 +50,7 @@ ERA5 = ("reanalysis-era5-single-levels-monthly-means", [
     "total_sky_direct_solar_radiation_at_surface", "2m_temperature", "geopotential", "land_sea_mask",
 ])
 ERA5_LAND = ("reanalysis-era5-land-monthly-means", [
-    "2m_temperature", "total_precipitation", "snowfall", "geopotential",
+    "2m_temperature", "total_precipitation", "snowfall",
 ])
 
 
@@ -161,11 +163,7 @@ def main():
     f_era5 = os.path.join(SCARICATI, f"era5_{anni[0]}_{anni[-1]}.grib")
     f_land = os.path.join(SCARICATI, f"era5land_{anni[0]}_{anni[-1]}.grib")
     scarica(*ERA5, anni, f_era5)
-    try:
-        scarica(*ERA5_LAND, anni, f_land)
-    except Exception as e:  # es. variabile non disponibile nel dataset: riprovo senza orografia
-        print(f"ERA5-Land con orografia non disponibile ({e}); riprovo senza")
-        scarica(ERA5_LAND[0], [v for v in ERA5_LAND[1] if v != "geopotential"], anni, f_land)
+    scarica(*ERA5_LAND, anni, f_land)
 
     e5, lat5, lon5 = leggi_grib(f_era5)
     el, latl, lonl = leggi_grib(f_land)
