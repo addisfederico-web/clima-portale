@@ -66,6 +66,7 @@ def periodo():
 
 _client = None
 _lavori = None
+_rifiutate = []
 
 
 def client():
@@ -93,9 +94,11 @@ def lavori():
             print(f"Richiesta non riuscita: {job.get('jobID')} {job.get('processID')} {job.get('status')} "
                   f"del {job.get('created')}: {str(job.get('message') or job.get('detail') or '')[:300]}")
             try:
-                print(f"  errore: {str(c.get_remote(job['jobID']).json.get('detail', ''))[:500]}")
-            except Exception as e:  # noqa: BLE001
-                print(f"  dettaglio non disponibile: {e}")
+                rem = c.get_remote(job["jobID"])
+                _rifiutate.append((job.get("processID"), rem.request))
+                rem.get_results()
+            except Exception as e:  # noqa: BLE001 - il messaggio del CDS spiega il rifiuto
+                print(f"  motivo: {str(e)[:600]}")
         for job in c.get_jobs(status=["accepted", "running", "successful"], limit=200).json.get("jobs", []):
             try:
                 remoto = c.get_remote(job["jobID"])
@@ -132,6 +135,9 @@ def scarica(dataset, variabili, anni, destinazione):
             continue
         if trovata:
             print(f"{dataset} {gruppo[0]}-{gruppo[-1]}: in coda dal CDS ({trovata[0][0]})")
+        elif (dataset, r) in _rifiutate:
+            print(f"{dataset} {gruppo[0]}-{gruppo[-1]}: la stessa richiesta è stata rifiutata dal CDS (motivo sopra): "
+                  "non la ripeto")
         else:
             rem = c.submit(dataset, r)
             print(f"{dataset} {gruppo[0]}-{gruppo[-1]}: richiesta inviata ({rem.request_id})")
