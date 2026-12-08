@@ -1,10 +1,12 @@
 name: Aggiorna clima medio (ERA5)
 
-# Una volta l'anno, il 20 febbraio (i dati ERA5 dell'anno appena concluso sono già definitivi):
-# ricalcola le medie degli ultimi 30 anni completi
+# Ricalcola le medie degli ultimi 30 anni completi quando cambia il periodo (da febbraio i dati ERA5 dell'anno
+# appena concluso sono definitivi). Le richieste al Climate Data Store restano in coda anche per ore: ogni
+# esecuzione invia quelle mancanti e termina; quella successiva scarica i dati pronti. Ogni 3 ore controlla;
+# se le medie del periodo sono già calcolate termina subito.
 on:
   schedule:
-    - cron: "23 4 20 2 *"
+    - cron: "23 */3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -17,8 +19,7 @@ concurrency:
 jobs:
   aggiorna:
     runs-on: ubuntu-latest
-    # le richieste al Climate Data Store possono restare in coda a lungo
-    timeout-minutes: 300
+    timeout-minutes: 60
     steps:
       - name: Controlla la chiave del Climate Data Store
         env:

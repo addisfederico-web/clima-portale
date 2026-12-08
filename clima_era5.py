@@ -65,80 +65,93 @@ def periodo():
 
 
 _client = None
+_lavori = None
 
 
 def client():
-    """Client del Climate Data Store. Al primo uso elimina le richieste ancora in coda lasciate da esecuzioni
-    interrotte: il CDS esegue poche richieste per utente alla volta e quelle orfane bloccano le nuove."""
     global _client
-    if _client is not None:
-        return _client
-    from ecmwf.datastores import Client
-    chiave = (os.environ.get("CDS_API_KEY") or "").strip().strip('"').strip("'")
-    if chiave.lower().startswith("key:"):
-        chiave = chiave[4:].strip()
-    if ":" in chiave:  # vecchio formato "UID:chiave" del Climate Data Store
-        chiave = chiave.split(":", 1)[1].strip()
-    if not chiave:
-        sys.exit("Manca la chiave del Climate Data Store (CDS_API_KEY)")
-    _client = Client(url=CDS_URL, key=chiave)
-    for job in _client.get_jobs(status=["accepted", "running"], limit=100).json.get("jobs", []):
-        print(f"Richiesta in coda da un'esecuzione precedente: {job.get('jobID')} {job.get('processID')} "
-              f"{job.get('status')} dal {job.get('created')}: la elimino")
-        try:
-            _client.delete(job["jobID"])
-        except Exception as e:  # noqa: BLE001
-            print(f"  non eliminata: {e}")
+    if _client is None:
+        from ecmwf.datastores import Client
+        chiave = (os.environ.get("CDS_API_KEY") or "").strip().strip('"').strip("'")
+        if chiave.lower().startswith("key:"):
+            chiave = chiave[4:].strip()
+        if ":" in chiave:  # vecchio formato "UID:chiave" del Climate Data Store
+            chiave = chiave.split(":", 1)[1].strip()
+        if not chiave:
+            sys.exit("Manca la chiave del Climate Data Store (CDS_API_KEY)")
+        _client = Client(url=CDS_URL, key=chiave, progress=False)
     return _client
 
 
-def gia_pronta(c, dataset, richiesta):
-    """Richiesta identica già completata (es. in un'esecuzione interrotta durante il download): la riusa."""
-    for job in c.get_jobs(status="successful", limit=100).json.get("jobs", []):
-        if job.get("processID") != dataset:
-            continue
-        remoto = c.get_remote(job["jobID"])
-        if remoto.request == richiesta:
-            return remoto
-    return None
+def lavori():
+    """Richieste dell'utente sul CDS (in coda, in corso, completate) con la richiesta originale."""
+    global _lavori
+    if _lavori is None:
+        c = client()
+        _lavori = []
+        for job in c.get_jobs(status=["accepted", "running", "successful"], limit=200).json.get("jobs", []):
+            try:
+                remoto = c.get_remote(job["jobID"])
+                _lavori.append((job.get("processID"), job.get("status"), remoto))
+            except Exception as e:  # noqa: BLE001
+                print(f"  richiesta {job.get('jobID')}: {e}")
+    return _lavori
+
+
+def richieste(dataset, variabili, anni):
+    out = []
+    for i in range(0, len(anni), 10):
+        gruppo = anni[i:i + 10]
+        out.append((gruppo, {
+            "product_type": ["monthly_averaged_reanalysis"], "variable": variabili,
+            "year": [str(a) for a in gruppo], "month": [f"{m:02d}" for m in range(1, 13)], "time": ["00:00"],
+            "data_format": "grib", "download_format": "unarchived", "area": AREA}))
+    return out
 
 
 def scarica(dataset, variabili, anni, destinazione):
+    """Richieste di 10 anni al CDS, senza attendere: la coda del CDS può durare ore. Le richieste già inviate
+    (anche da esecuzioni precedenti) si riconoscono dal contenuto; si scarica solo quando sono tutte pronte.
+    Restituisce True se il file è completo, False se qualche richiesta è ancora in coda."""
     if os.path.exists(destinazione) and os.path.getsize(destinazione) > 0:
-        print(f"Già scaricato: {destinazione}")
         return True
     c = client()
-    richiesta = {
-        "product_type": ["monthly_averaged_reanalysis"],
-        "variable": variabili,
-        "month": [f"{m:02d}" for m in range(1, 13)],
-        "time": ["00:00"],
-        "data_format": "grib",
-        "download_format": "unarchived",
-        "area": AREA,
-    }
-    # richieste di 10 anni alla volta, inviate tutte insieme: le richieste piccole passano prima in coda
-    remoti = []
-    for i in range(0, len(anni), 10):
-        gruppo = anni[i:i + 10]
-        r = {**richiesta, "year": [str(a) for a in gruppo]}
-        remoto = gia_pronta(c, dataset, r)
-        if remoto is None:
-            remoto = c.submit(dataset, r)
-            print(f"Richiesta {dataset} anni {gruppo[0]}-{gruppo[-1]}: {remoto.request_id}", flush=True)
+    pronte, attesa = [], 0
+    for gruppo, r in richieste(dataset, variabili, anni):
+        trovata = [(stato, rem) for ds, stato, rem in lavori() if ds == dataset and rem.request == r]
+        fatta = next((rem for stato, rem in trovata if stato == "successful"), None)
+        if fatta is not None:
+            pronte.append((gruppo, fatta))
+            continue
+        if trovata:
+            print(f"{dataset} {gruppo[0]}-{gruppo[-1]}: in coda dal CDS ({trovata[0][0]})")
         else:
-            print(f"Richiesta {dataset} anni {gruppo[0]}-{gruppo[-1]} già pronta: {remoto.request_id}", flush=True)
-        remoti.append((gruppo, remoto))
+            rem = c.submit(dataset, r)
+            print(f"{dataset} {gruppo[0]}-{gruppo[-1]}: richiesta inviata ({rem.request_id})")
+        attesa += 1
+    if attesa:
+        return False
     with open(destinazione + ".tmp", "wb") as uscita:
-        for gruppo, remoto in remoti:
+        for gruppo, remoto in pronte:
             parte = f"{destinazione}.{gruppo[0]}"
-            remoto.download(parte)  # attende che la richiesta sia completata
+            remoto.download(parte)
             with open(parte, "rb") as f:
                 uscita.write(f.read())  # i file GRIB si possono concatenare
             os.remove(parte)
     os.replace(destinazione + ".tmp", destinazione)
-    print(f"  scaricato {os.path.getsize(destinazione) / 1e6:.1f} MB")
+    print(f"{dataset}: scaricato {os.path.getsize(destinazione) / 1e6:.1f} MB")
     return True
+
+
+def elimina_orfane(necessarie):
+    """Elimina le richieste in coda che non servono più (di periodi o variabili diversi)."""
+    for ds, stato, rem in lavori():
+        if stato in ("accepted", "running") and (ds, rem.request) not in necessarie:
+            print(f"Richiesta in coda non più necessaria: {rem.request_id} {ds}: la elimino")
+            try:
+                client().delete(rem.request_id)
+            except Exception as e:  # noqa: BLE001
+                print(f"  non eliminata: {e}")
 
 
 def leggi_grib(percorso):
@@ -237,8 +250,19 @@ def main():
 
     f_era5 = os.path.join(SCARICATI, f"era5_{anni[0]}_{anni[-1]}.grib")
     f_land = os.path.join(SCARICATI, f"era5land_{anni[0]}_{anni[-1]}.grib")
-    scarica(*ERA5, anni, f_era5)
-    scarica(*ERA5_LAND, anni, f_land)
+    stato_p = os.path.join(CARTELLA, "clima_stato.json")
+    if os.path.exists(stato_p) and os.environ.get("FORZA") != "1":
+        with open(stato_p, encoding="utf-8") as f:
+            st = json.load(f)
+        if st.get("periodo") == f"{anni[0]}-{anni[-1]}":
+            print(f"Medie {anni[0]}-{anni[-1]} già calcolate")
+            return 0
+    necessarie = [(ds, r) for ds, var in (ERA5, ERA5_LAND) for _, r in richieste(ds, var, anni)]
+    elimina_orfane(necessarie)
+    pronti = [scarica(*ERA5, anni, f_era5), scarica(*ERA5_LAND, anni, f_land)]
+    if not all(pronti):
+        print("Richieste ancora in coda al Climate Data Store: si riprova alla prossima esecuzione")
+        return 0
 
     e5, lat5, lon5 = leggi_grib(f_era5)
     el, latl, lonl = leggi_grib(f_land)
