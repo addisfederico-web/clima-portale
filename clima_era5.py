@@ -128,6 +128,24 @@ def scarica(dataset, variabili, anni, destinazione):
     pronte, attesa = [], 0
     # il CDS accetta poche richieste in coda per dataset e utente ("request data sequentially"):
     # se ce n'è già una in coda per questo dataset non se ne inviano altre
+    # richieste in coda da oltre 12 ore senza partire: si annullano (verranno reinviate una alla volta)
+    adesso = datetime.now(timezone.utc)
+    for i, (ds, stato, rem) in enumerate(list(lavori())):
+        try:
+            creata = rem.created_at
+            if isinstance(creata, str):
+                creata = datetime.fromisoformat(creata.replace("Z", "+00:00"))
+            if creata and creata.tzinfo is None:
+                creata = creata.replace(tzinfo=timezone.utc)
+        except Exception:  # noqa: BLE001
+            continue
+        if ds == dataset and stato == "accepted" and creata and (adesso - creata).total_seconds() > 12 * 3600:
+            print(f"{dataset}: richiesta {rem.request_id} in coda dal {creata:%d/%m %H:%M} senza partire: la annullo")
+            try:
+                rem.delete()
+            except Exception as e:  # noqa: BLE001
+                print(f"  non annullata: {e}")
+            _lavori.remove((ds, stato, rem))
     in_coda = any(ds == dataset and stato in ("accepted", "running") for ds, stato, _ in lavori())
     for gruppo, r in richieste(dataset, variabili, anni):
         trovata = [(stato, rem) for ds, stato, rem in lavori() if ds == dataset and rem.request == r]
