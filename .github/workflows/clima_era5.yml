@@ -50,7 +50,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dati/clima_*.csv dati/clima_stato.json
+          git add -A dati/
           if git diff --cached --quiet; then
             echo "Nessun dato nuovo"
             exit 0
