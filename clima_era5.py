@@ -98,7 +98,8 @@ def lavori():
                 _rifiutate.append((job.get("processID"), rem.request))
                 rem.get_results()
             except Exception as e:  # noqa: BLE001 - il messaggio del CDS spiega il rifiuto
-                print(f"  motivo: {str(e)[:600]}")
+                testo = getattr(getattr(e, "response", None), "text", "") or str(e)
+                print(f"  motivo: {testo[:800]}")
         for job in c.get_jobs(status=["accepted", "running", "successful"], limit=200).json.get("jobs", []):
             try:
                 remoto = c.get_remote(job["jobID"])
