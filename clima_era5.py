@@ -66,7 +66,6 @@ def periodo():
 
 _client = None
 _lavori = None
-_rifiutate = []
 
 
 def client():
@@ -95,7 +94,6 @@ def lavori():
                   f"del {job.get('created')}: {str(job.get('message') or job.get('detail') or '')[:300]}")
             try:
                 rem = c.get_remote(job["jobID"])
-                _rifiutate.append((job.get("processID"), rem.request))
                 rem.get_results()
             except Exception as e:  # noqa: BLE001 - il messaggio del CDS spiega il rifiuto
                 testo = getattr(getattr(e, "response", None), "text", "") or str(e)
@@ -128,21 +126,24 @@ def scarica(dataset, variabili, anni, destinazione):
         return True
     c = client()
     pronte, attesa = [], 0
+    # il CDS accetta poche richieste in coda per dataset e utente ("request data sequentially"):
+    # se ce n'è già una in coda per questo dataset non se ne inviano altre
+    in_coda = any(ds == dataset and stato in ("accepted", "running") for ds, stato, _ in lavori())
     for gruppo, r in richieste(dataset, variabili, anni):
         trovata = [(stato, rem) for ds, stato, rem in lavori() if ds == dataset and rem.request == r]
         fatta = next((rem for stato, rem in trovata if stato == "successful"), None)
         if fatta is not None:
             pronte.append((gruppo, fatta))
             continue
+        attesa += 1
         if trovata:
-            print(f"{dataset} {gruppo[0]}-{gruppo[-1]}: in coda dal CDS ({trovata[0][0]})")
-        elif (dataset, r) in _rifiutate:
-            print(f"{dataset} {gruppo[0]}-{gruppo[-1]}: la stessa richiesta è stata rifiutata dal CDS (motivo sopra): "
-                  "non la ripeto")
+            print(f"{dataset} {gruppo[0]}-{gruppo[-1]}: in coda al CDS ({trovata[0][0]})")
+        elif in_coda:
+            print(f"{dataset} {gruppo[0]}-{gruppo[-1]}: in attesa che finisca la richiesta in coda")
         else:
             rem = c.submit(dataset, r)
+            in_coda = True
             print(f"{dataset} {gruppo[0]}-{gruppo[-1]}: richiesta inviata ({rem.request_id})")
-        attesa += 1
     if attesa:
         return False
     with open(destinazione + ".tmp", "wb") as uscita:
