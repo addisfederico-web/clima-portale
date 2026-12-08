@@ -89,6 +89,13 @@ def lavori():
     if _lavori is None:
         c = client()
         _lavori = []
+        for job in c.get_jobs(status=["failed", "rejected", "dismissed"], limit=20).json.get("jobs", []):
+            print(f"Richiesta non riuscita: {job.get('jobID')} {job.get('processID')} {job.get('status')} "
+                  f"del {job.get('created')}: {str(job.get('message') or job.get('detail') or '')[:300]}")
+            try:
+                print(f"  errore: {str(c.get_remote(job['jobID']).json.get('detail', ''))[:500]}")
+            except Exception as e:  # noqa: BLE001
+                print(f"  dettaglio non disponibile: {e}")
         for job in c.get_jobs(status=["accepted", "running", "successful"], limit=200).json.get("jobs", []):
             try:
                 remoto = c.get_remote(job["jobID"])
