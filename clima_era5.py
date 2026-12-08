@@ -89,7 +89,7 @@ def lavori():
     if _lavori is None:
         c = client()
         _lavori = []
-        for job in c.get_jobs(status=["failed", "rejected", "dismissed"], limit=20).json.get("jobs", []):
+        for job in c.get_jobs(status=["failed", "rejected"], limit=20).json.get("jobs", []):
             print(f"Richiesta non riuscita: {job.get('jobID')} {job.get('processID')} {job.get('status')} "
                   f"del {job.get('created')}: {str(job.get('message') or job.get('detail') or '')[:300]}")
             try:
