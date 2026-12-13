@@ -89,18 +89,10 @@ def lavori():
     if _lavori is None:
         c = client()
         _lavori = []
-        for job in c.get_jobs(status=["failed", "rejected"], limit=20).json.get("jobs", []):
-            print(f"Richiesta non riuscita: {job.get('jobID')} {job.get('processID')} {job.get('status')} "
-                  f"del {job.get('created')}: {str(job.get('message') or job.get('detail') or '')[:300]}")
-            try:
-                rem = c.get_remote(job["jobID"])
-                rem.get_results()
-            except Exception as e:  # noqa: BLE001 - il messaggio del CDS spiega il rifiuto
-                testo = getattr(getattr(e, "response", None), "text", "") or str(e)
-                print(f"  motivo: {testo[:800]}")
         for job in c.get_jobs(status=["accepted", "running", "successful"], limit=200).json.get("jobs", []):
             try:
                 remoto = c.get_remote(job["jobID"])
+                remoto.request  # dettagli letti subito: le richieste scadute non entrano nell'elenco
                 _lavori.append((job.get("processID"), job.get("status"), remoto))
             except Exception as e:  # noqa: BLE001
                 print(f"  richiesta {job.get('jobID')}: {e}")
@@ -171,6 +163,7 @@ def scarica(dataset, variabili, anni, destinazione):
                     fatta.delete()
                 except Exception:  # noqa: BLE001
                     pass
+                _lavori[:] = [x for x in _lavori if x[2] is not fatta]
                 trovata = [(st, rm) for st, rm in trovata if rm is not fatta]
         attesa += 1
         if any(st in ("accepted", "running") for st, _ in trovata):
