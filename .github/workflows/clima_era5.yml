@@ -41,10 +41,28 @@ jobs:
       - name: Installa dipendenze Python
         run: pip install requests numpy scipy eccodes ecmwf-datastores-client
 
+      - name: Decenni già scaricati
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p grib/decenni
+          gh release download era5-grezzi -D grib/decenni -p "*.grib" 2>/dev/null || echo "Nessun decennio conservato"
+          ls -l grib/decenni
+
       - name: Scarica ed elabora
         env:
           CDS_API_KEY: ${{ secrets.CDS_API_KEY }}
         run: python clima_era5.py
+
+      - name: Conserva i decenni scaricati
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ls grib/decenni/*.grib >/dev/null 2>&1 || exit 0
+          gh release view era5-grezzi >/dev/null 2>&1 || gh release create era5-grezzi --title "ERA5: dati mensili grezzi per decennio" \
+            --notes "File GRIB scaricati dal Climate Data Store (Copernicus, ERA5 ed ERA5-Land, medie mensili), conservati per non doverli richiedere di nuovo."
+          gh release upload era5-grezzi grib/decenni/*.grib --clobber
 
       - name: Salva i dati
         run: |

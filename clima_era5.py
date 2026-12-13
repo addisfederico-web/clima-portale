@@ -125,7 +125,7 @@ def scarica(dataset, variabili, anni, destinazione):
     if os.path.exists(destinazione) and os.path.getsize(destinazione) > 0:
         return True
     c = client()
-    pronte, attesa = [], 0
+    attesa = 0
     # il CDS accetta poche richieste in coda per dataset e utente ("request data sequentially"):
     # se ce n'è già una in coda per questo dataset non se ne inviano altre
     # richieste in coda da oltre 12 ore senza partire: si annullano (verranno reinviate una alla volta)
@@ -147,15 +147,34 @@ def scarica(dataset, variabili, anni, destinazione):
                 print(f"  non annullata: {e}")
             _lavori.remove((ds, stato, rem))
     in_coda = any(ds == dataset and stato in ("accepted", "running") for ds, stato, _ in lavori())
+    parti = []
     for gruppo, r in richieste(dataset, variabili, anni):
+        # ogni decennio si scarica appena è pronto e si conserva (release "era5-grezzi"): il CDS cancella i
+        # risultati dopo qualche giorno, e la coda per i decenni successivi può durare più di così
+        parte = os.path.join(SCARICATI, "decenni", f"{dataset}_{gruppo[0]}-{gruppo[-1]}.grib")
+        parti.append(parte)
+        if os.path.exists(parte) and os.path.getsize(parte) > 0:
+            continue
         trovata = [(stato, rem) for ds, stato, rem in lavori() if ds == dataset and rem.request == r]
         fatta = next((rem for stato, rem in trovata if stato == "successful"), None)
         if fatta is not None:
-            pronte.append((gruppo, fatta))
-            continue
+            os.makedirs(os.path.dirname(parte), exist_ok=True)
+            try:
+                fatta.download(parte + ".tmp")
+                os.replace(parte + ".tmp", parte)
+                print(f"{dataset} {gruppo[0]}-{gruppo[-1]}: scaricato {os.path.getsize(parte) / 1e6:.1f} MB")
+                continue
+            except requests.HTTPError as e:  # risultato scaduto sul CDS: si richiede di nuovo
+                print(f"{dataset} {gruppo[0]}-{gruppo[-1]}: risultato non più disponibile sul CDS ({e}), "
+                      "lo richiedo di nuovo")
+                try:
+                    fatta.delete()
+                except Exception:  # noqa: BLE001
+                    pass
+                trovata = [(st, rm) for st, rm in trovata if rm is not fatta]
         attesa += 1
-        if trovata:
-            print(f"{dataset} {gruppo[0]}-{gruppo[-1]}: in coda al CDS ({trovata[0][0]})")
+        if any(st in ("accepted", "running") for st, _ in trovata):
+            print(f"{dataset} {gruppo[0]}-{gruppo[-1]}: in coda al CDS")
         elif in_coda:
             print(f"{dataset} {gruppo[0]}-{gruppo[-1]}: in attesa che finisca la richiesta in coda")
         else:
@@ -165,14 +184,11 @@ def scarica(dataset, variabili, anni, destinazione):
     if attesa:
         return False
     with open(destinazione + ".tmp", "wb") as uscita:
-        for gruppo, remoto in pronte:
-            parte = f"{destinazione}.{gruppo[0]}"
-            remoto.download(parte)
+        for parte in parti:
             with open(parte, "rb") as f:
                 uscita.write(f.read())  # i file GRIB si possono concatenare
-            os.remove(parte)
     os.replace(destinazione + ".tmp", destinazione)
-    print(f"{dataset}: scaricato {os.path.getsize(destinazione) / 1e6:.1f} MB")
+    print(f"{dataset}: completo {os.path.getsize(destinazione) / 1e6:.1f} MB")
     return True
 
 
