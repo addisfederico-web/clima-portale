@@ -1,0 +1,11 @@
+{
+  "periodo": "1996-2025",
+  "anni_completi": 30,
+  "comuni": 7896,
+  "fonte_temperatura": "ERA5",
+  "fonti": {
+    "ERA5": "Copernicus Climate Change Service, ERA5 monthly averaged data on single levels",
+    "ERA5-Land": "Copernicus Climate Change Service, ERA5-Land monthly averaged data"
+  },
+  "elaborato_il": "2026-12-14T14:36:40+00:00"
+}
