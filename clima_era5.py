@@ -210,7 +210,9 @@ def leggi_grib(percorso):
                 nome = eccodes.codes_get(gid, "shortName")
                 tipi[(eccodes.codes_get(gid, "edition"), eccodes.codes_get(gid, "paramId"), nome,
                       eccodes.codes_get(gid, "name"), eccodes.codes_get(gid, "units"))] += 1
-                data = str(eccodes.codes_get(gid, "dataDate"))
+                # mese di validità: le variabili cumulate (tp, sf, ssrd, fdir, cdir) hanno dataDate
+                # all'ultimo giorno del mese precedente alle 18:00, quindi dataDate le sposterebbe di un mese
+                data = str(eccodes.codes_get(gid, "validityDate"))
                 valori = eccodes.codes_get_values(gid).astype(np.float64)
                 if eccodes.codes_get(gid, "bitmapPresent"):
                     valori[valori == eccodes.codes_get(gid, "missingValue")] = np.nan
